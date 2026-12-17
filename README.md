@@ -28,7 +28,7 @@ Open http://localhost:5180.
 | `npm run seed` | Regenerate the seed data |
 
 Settings live in `.env` (copy of `.env.example`). `VITE_DATA_SOURCE=seed` is the default.
-A production host must send every path to `index.html` (the app uses browser routing).
+The build is a static site that needs no server: see [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## Screens
 
@@ -49,9 +49,10 @@ src/
     data/       provider interfaces, seed provider, API provider, adapters
     api/        HTTP client
     assistant/  assistant interface and demo implementation
-  data/         seed/ (generated JSON), masters/ (map outlines)
+  data/         masters/ (map outlines)
   config/       env, endpoints, business rules, navigation
   types/        domain models
+public/data/    seed data (generated JSON, all simulated)
 scripts/        seed generator and map tracing tool
 ```
 

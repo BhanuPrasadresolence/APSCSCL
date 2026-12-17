@@ -1,6 +1,6 @@
 // Deterministic seed-data generator for the APSCSCL Decision Layer demo.
 //
-//   npm run seed      → rewrites src/data/seed/*.json
+//   npm run seed      → rewrites public/data/*.json
 //
 // EVERYTHING this script produces except the geography names in masters.mjs is SIMULATED.
 // Each output file carries a `_meta` block with its provenance, and every record carries a
@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { DISTRICTS } from './masters.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const OUT = path.resolve(__dirname, '../src/data/seed');
+const OUT = path.resolve(__dirname, '../public/data');
 fs.mkdirSync(OUT, { recursive: true });
 
 // ---------- deterministic PRNG ----------

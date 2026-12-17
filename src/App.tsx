@@ -1,5 +1,5 @@
 import { Suspense, lazy } from 'react';
-import { BrowserRouter, Link, Navigate, Route, Routes } from 'react-router-dom';
+import { HashRouter, Link, Navigate, Route, Routes } from 'react-router-dom';
 import { ReferenceProvider } from './context/ReferenceContext';
 import { ToastProvider } from './components/common/ui';
 import { AppShell } from './components/layout/AppShell';
@@ -33,7 +33,7 @@ const ROUTES = [
 
 export default function App() {
   return (
-    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <HashRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <ToastProvider>
         <ReferenceProvider>
           <Suspense fallback={<div className="state"><div className="spinner" />Loading…</div>}>
@@ -47,6 +47,6 @@ export default function App() {
           </Suspense>
         </ReferenceProvider>
       </ToastProvider>
-    </BrowserRouter>
+    </HashRouter>
   );
 }

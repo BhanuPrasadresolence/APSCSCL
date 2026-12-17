@@ -1,6 +1,6 @@
 # Formulas and assumptions
 
-Constants are in `src/config/businessRules.ts` and `src/data/seed/rate-card.json`.
+Constants are in `src/config/businessRules.ts` and `public/data/rate-card.json`.
 Calculations are in `src/services/domain/`.
 
 ## Taken from the reference prototype

@@ -1,5 +1,5 @@
 // SEED data provider — the current implementation of every provider interface.
-// Reads the generated JSON in src/data/seed (all flagged DEMO / SIMULATED) and adds a small
+// Reads the generated JSON in public/data (all flagged DEMO / SIMULATED) and adds a small
 // artificial latency so loading states are exercised. User-created records are kept in
 // localStorage (see localStore.ts) and tagged provenance "user-local".
 import type {
@@ -9,38 +9,33 @@ import type {
 import type { DataProviders } from '../providers/interfaces';
 import { env } from '@/config/env';
 import { localStore } from './localStore';
+import { loadJson } from './loadJson';
 
 const delay = <T>(value: T): Promise<T> =>
   new Promise((resolve) => setTimeout(() => resolve(value), env.seedLatencyMs));
 
-// Lazy-load each seed file once (keeps the initial bundle small).
-const cache = new Map<string, Promise<any>>();
-const load = <T = any>(name: string, loader: () => Promise<any>): Promise<T> => {
-  if (!cache.has(name)) cache.set(name, loader().then((m) => m.default ?? m));
-  return cache.get(name)!;
-};
 const seed = {
-  provenance: () => load('provenance', () => import('@/data/seed/provenance.json')),
-  districts: () => load('districts', () => import('@/data/seed/districts.json')),
-  mandals: () => load('mandals', () => import('@/data/seed/mandals.json')),
-  periods: () => load('periods', () => import('@/data/seed/periods.json')),
-  godowns: () => load('godowns', () => import('@/data/seed/godowns.json')),
-  compartments: () => load('compartments', () => import('@/data/seed/compartments.json')),
-  stock: () => load('stock', () => import('@/data/seed/stock-positions.json')),
-  rents: () => load('rents', () => import('@/data/seed/rents.json')),
-  ht: () => load('ht', () => import('@/data/seed/ht-rates.json')),
-  conditions: () => load('conditions', () => import('@/data/seed/godown-conditions.json')),
-  sidings: () => load('sidings', () => import('@/data/seed/railway-sidings.json')),
-  metrics: () => load('metrics', () => import('@/data/seed/district-metrics.json')),
-  snapshots: () => load('snapshots', () => import('@/data/seed/district-snapshots.json')),
-  seasonal: () => load('seasonal', () => import('@/data/seed/seasonal-balance.json')),
-  rateCard: () => load('rateCard', () => import('@/data/seed/rate-card.json')),
-  questionnaire: () => load('questionnaire', () => import('@/data/seed/questionnaire.json')),
-  assessments: () => load('assessments', () => import('@/data/seed/assessments.json')),
-  intra: () => load('intra', () => import('@/data/seed/intra-district.json')),
-  transfers: () => load('transfers', () => import('@/data/seed/transfers.json')),
-  notifications: () => load('notifications', () => import('@/data/seed/notifications.json')),
-  reports: () => load('reports', () => import('@/data/seed/report-history.json')),
+  provenance: () => loadJson('provenance'),
+  districts: () => loadJson('districts'),
+  mandals: () => loadJson('mandals'),
+  periods: () => loadJson('periods'),
+  godowns: () => loadJson('godowns'),
+  compartments: () => loadJson('compartments'),
+  stock: () => loadJson('stock-positions'),
+  rents: () => loadJson('rents'),
+  ht: () => loadJson('ht-rates'),
+  conditions: () => loadJson('godown-conditions'),
+  sidings: () => loadJson('railway-sidings'),
+  metrics: () => loadJson('district-metrics'),
+  snapshots: () => loadJson('district-snapshots'),
+  seasonal: () => loadJson('seasonal-balance'),
+  rateCard: () => loadJson('rate-card'),
+  questionnaire: () => loadJson('questionnaire'),
+  assessments: () => loadJson('assessments'),
+  intra: () => loadJson('intra-district'),
+  transfers: () => loadJson('transfers'),
+  notifications: () => loadJson('notifications'),
+  reports: () => loadJson('report-history'),
 };
 
 async function godownGeo(): Promise<Map<string, Godown>> {

@@ -1,4 +1,6 @@
+/// <reference types="node" />
 // Checks that the business formulas hold and that screens stay consistent with one another.
+import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { setProviders } from '@/services/data';
 import { createSeedProvider } from '@/services/data/seed/seedProvider';
@@ -12,6 +14,8 @@ import { buildSystemPlan, loadTransferContext } from './transferService';
 import { loadAssessmentOverview } from './assessmentService';
 
 beforeAll(() => {
+  // serve the data/ files from disk, as a static host would
+  globalThis.fetch = (async (url: string) => new Response(readFileSync(`public/${String(url).replace(/^.*?data\//, 'data/')}`, 'utf8'))) as typeof fetch;
   const memory = new Map<string, string>();
   (globalThis as any).window = { localStorage: { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => void memory.set(k, v), removeItem: (k: string) => void memory.delete(k) } };
   setProviders(createSeedProvider());

@@ -4,6 +4,8 @@ import path from 'node:path';
 
 export default defineConfig({
   plugins: [react()],
+  // relative asset and data paths, so the build works from any folder (e.g. GitHub Pages /APSCSCL/)
+  base: './',
   resolve: { alias: { '@': path.resolve(__dirname, 'src') } },
   server: { port: 5180 },
   preview: { port: 4180 },
