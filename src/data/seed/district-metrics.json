@@ -1,0 +1,612 @@
+{
+ "_meta": {
+  "dataset": "District operating metrics (allocation, mills, FPS, compliance)",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "records": [
+  {
+   "districtId": "D01",
+   "monthlyAllocationMt": 29000,
+   "nonNfsaShare": 0.31,
+   "mills": {
+    "total": 3,
+    "operational": 3
+   },
+   "mlsPoints": 14,
+   "fps": 6202,
+   "fpsUnderWatch": 1,
+   "inTransitMt": 1184,
+   "trucksInTransit": 4,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 78,
+    "minorPct": 15,
+    "nonCompliantPct": 7,
+    "incidents": 2,
+    "anomalies": 2
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D02",
+   "monthlyAllocationMt": 24470,
+   "nonNfsaShare": 0.35000000000000003,
+   "mills": {
+    "total": 12,
+    "operational": 11
+   },
+   "mlsPoints": 11,
+   "fps": 5778,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 2433,
+   "trucksInTransit": 13,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 88,
+    "minorPct": 8,
+    "nonCompliantPct": 4,
+    "incidents": 2,
+    "anomalies": 2
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D03",
+   "monthlyAllocationMt": 16440,
+   "nonNfsaShare": 0.49,
+   "mills": {
+    "total": 6,
+    "operational": 5
+   },
+   "mlsPoints": 21,
+   "fps": 4557,
+   "fpsUnderWatch": 1,
+   "inTransitMt": 1064,
+   "trucksInTransit": 9,
+   "trucksDelayed": 2,
+   "compliance": {
+    "compliantPct": 91,
+    "minorPct": 3,
+    "nonCompliantPct": 6,
+    "incidents": 2,
+    "anomalies": 1
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D04",
+   "monthlyAllocationMt": 13830,
+   "nonNfsaShare": 0.45,
+   "mills": {
+    "total": 11,
+    "operational": 10
+   },
+   "mlsPoints": 15,
+   "fps": 5293,
+   "fpsUnderWatch": 3,
+   "inTransitMt": 1303,
+   "trucksInTransit": 12,
+   "trucksDelayed": 3,
+   "compliance": {
+    "compliantPct": 82,
+    "minorPct": 12,
+    "nonCompliantPct": 6,
+    "incidents": 0,
+    "anomalies": 1
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D05",
+   "monthlyAllocationMt": 27470,
+   "nonNfsaShare": 0.22,
+   "mills": {
+    "total": 9,
+    "operational": 9
+   },
+   "mlsPoints": 19,
+   "fps": 3351,
+   "fpsUnderWatch": 2,
+   "inTransitMt": 2970,
+   "trucksInTransit": 4,
+   "trucksDelayed": 3,
+   "compliance": {
+    "compliantPct": 83,
+    "minorPct": 16,
+    "nonCompliantPct": 1,
+    "incidents": 0,
+    "anomalies": 2
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D06",
+   "monthlyAllocationMt": 15740,
+   "nonNfsaShare": 0.67,
+   "mills": {
+    "total": 3,
+    "operational": 3
+   },
+   "mlsPoints": 18,
+   "fps": 4124,
+   "fpsUnderWatch": 3,
+   "inTransitMt": 1471,
+   "trucksInTransit": 13,
+   "trucksDelayed": 3,
+   "compliance": {
+    "compliantPct": 85,
+    "minorPct": 10,
+    "nonCompliantPct": 5,
+    "incidents": 0,
+    "anomalies": 1
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D07",
+   "monthlyAllocationMt": 29920,
+   "nonNfsaShare": 0.56,
+   "mills": {
+    "total": 5,
+    "operational": 4
+   },
+   "mlsPoints": 13,
+   "fps": 3179,
+   "fpsUnderWatch": 3,
+   "inTransitMt": 3377,
+   "trucksInTransit": 11,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 79,
+    "minorPct": 14,
+    "nonCompliantPct": 7,
+    "incidents": 2,
+    "anomalies": 1
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D08",
+   "monthlyAllocationMt": 21340,
+   "nonNfsaShare": 0.39,
+   "mills": {
+    "total": 3,
+    "operational": 2
+   },
+   "mlsPoints": 12,
+   "fps": 4158,
+   "fpsUnderWatch": 2,
+   "inTransitMt": 2117,
+   "trucksInTransit": 13,
+   "trucksDelayed": 0,
+   "compliance": {
+    "compliantPct": 83,
+    "minorPct": 12,
+    "nonCompliantPct": 5,
+    "incidents": 1,
+    "anomalies": 2
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D09",
+   "monthlyAllocationMt": 15630,
+   "nonNfsaShare": 0.29,
+   "mills": {
+    "total": 6,
+    "operational": 5
+   },
+   "mlsPoints": 12,
+   "fps": 2948,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 953,
+   "trucksInTransit": 8,
+   "trucksDelayed": 2,
+   "compliance": {
+    "compliantPct": 89,
+    "minorPct": 9,
+    "nonCompliantPct": 2,
+    "incidents": 2,
+    "anomalies": 1
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D10",
+   "monthlyAllocationMt": 27570,
+   "nonNfsaShare": 0.56,
+   "mills": {
+    "total": 10,
+    "operational": 8
+   },
+   "mlsPoints": 16,
+   "fps": 4237,
+   "fpsUnderWatch": 1,
+   "inTransitMt": 2999,
+   "trucksInTransit": 4,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 89,
+    "minorPct": 10,
+    "nonCompliantPct": 1,
+    "incidents": 2,
+    "anomalies": 2
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D11",
+   "monthlyAllocationMt": 15980,
+   "nonNfsaShare": 0.37,
+   "mills": {
+    "total": 5,
+    "operational": 3
+   },
+   "mlsPoints": 11,
+   "fps": 4461,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 1482,
+   "trucksInTransit": 6,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 93,
+    "minorPct": 3,
+    "nonCompliantPct": 4,
+    "incidents": 2,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D12",
+   "monthlyAllocationMt": 25080,
+   "nonNfsaShare": 0.61,
+   "mills": {
+    "total": 9,
+    "operational": 9
+   },
+   "mlsPoints": 11,
+   "fps": 5806,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 2559,
+   "trucksInTransit": 7,
+   "trucksDelayed": 0,
+   "compliance": {
+    "compliantPct": 91,
+    "minorPct": 4,
+    "nonCompliantPct": 5,
+    "incidents": 0,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D13",
+   "monthlyAllocationMt": 7340,
+   "nonNfsaShare": 0.6,
+   "mills": {
+    "total": 7,
+    "operational": 6
+   },
+   "mlsPoints": 11,
+   "fps": 3423,
+   "fpsUnderWatch": 3,
+   "inTransitMt": 393,
+   "trucksInTransit": 9,
+   "trucksDelayed": 2,
+   "compliance": {
+    "compliantPct": 92,
+    "minorPct": 6,
+    "nonCompliantPct": 2,
+    "incidents": 3,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D14",
+   "monthlyAllocationMt": 11890,
+   "nonNfsaShare": 0.46,
+   "mills": {
+    "total": 6,
+    "operational": 6
+   },
+   "mlsPoints": 19,
+   "fps": 6316,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 804,
+   "trucksInTransit": 14,
+   "trucksDelayed": 3,
+   "compliance": {
+    "compliantPct": 77,
+    "minorPct": 20,
+    "nonCompliantPct": 3,
+    "incidents": 2,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D15",
+   "monthlyAllocationMt": 22410,
+   "nonNfsaShare": 0.4,
+   "mills": {
+    "total": 10,
+    "operational": 9
+   },
+   "mlsPoints": 21,
+   "fps": 5207,
+   "fpsUnderWatch": 1,
+   "inTransitMt": 2503,
+   "trucksInTransit": 13,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 92,
+    "minorPct": 1,
+    "nonCompliantPct": 7,
+    "incidents": 2,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D16",
+   "monthlyAllocationMt": 16870,
+   "nonNfsaShare": 0.67,
+   "mills": {
+    "total": 6,
+    "operational": 5
+   },
+   "mlsPoints": 18,
+   "fps": 3709,
+   "fpsUnderWatch": 1,
+   "inTransitMt": 1472,
+   "trucksInTransit": 7,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 89,
+    "minorPct": 4,
+    "nonCompliantPct": 7,
+    "incidents": 0,
+    "anomalies": 2
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D17",
+   "monthlyAllocationMt": 25180,
+   "nonNfsaShare": 0.41000000000000003,
+   "mills": {
+    "total": 9,
+    "operational": 9
+   },
+   "mlsPoints": 16,
+   "fps": 6161,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 1513,
+   "trucksInTransit": 4,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 80,
+    "minorPct": 19,
+    "nonCompliantPct": 1,
+    "incidents": 0,
+    "anomalies": 2
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D18",
+   "monthlyAllocationMt": 29880,
+   "nonNfsaShare": 0.73,
+   "mills": {
+    "total": 5,
+    "operational": 3
+   },
+   "mlsPoints": 11,
+   "fps": 3464,
+   "fpsUnderWatch": 1,
+   "inTransitMt": 2356,
+   "trucksInTransit": 14,
+   "trucksDelayed": 0,
+   "compliance": {
+    "compliantPct": 85,
+    "minorPct": 12,
+    "nonCompliantPct": 3,
+    "incidents": 2,
+    "anomalies": 1
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D19",
+   "monthlyAllocationMt": 28450,
+   "nonNfsaShare": 0.28,
+   "mills": {
+    "total": 8,
+    "operational": 6
+   },
+   "mlsPoints": 8,
+   "fps": 5025,
+   "fpsUnderWatch": 3,
+   "inTransitMt": 2687,
+   "trucksInTransit": 3,
+   "trucksDelayed": 3,
+   "compliance": {
+    "compliantPct": 79,
+    "minorPct": 16,
+    "nonCompliantPct": 5,
+    "incidents": 1,
+    "anomalies": 1
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D20",
+   "monthlyAllocationMt": 24010,
+   "nonNfsaShare": 0.61,
+   "mills": {
+    "total": 3,
+    "operational": 2
+   },
+   "mlsPoints": 19,
+   "fps": 6370,
+   "fpsUnderWatch": 3,
+   "inTransitMt": 2737,
+   "trucksInTransit": 3,
+   "trucksDelayed": 2,
+   "compliance": {
+    "compliantPct": 88,
+    "minorPct": 11,
+    "nonCompliantPct": 1,
+    "incidents": 2,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D21",
+   "monthlyAllocationMt": 11770,
+   "nonNfsaShare": 0.59,
+   "mills": {
+    "total": 3,
+    "operational": 1
+   },
+   "mlsPoints": 14,
+   "fps": 2666,
+   "fpsUnderWatch": 1,
+   "inTransitMt": 1402,
+   "trucksInTransit": 5,
+   "trucksDelayed": 3,
+   "compliance": {
+    "compliantPct": 82,
+    "minorPct": 11,
+    "nonCompliantPct": 7,
+    "incidents": 0,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D22",
+   "monthlyAllocationMt": 21730,
+   "nonNfsaShare": 0.7000000000000001,
+   "mills": {
+    "total": 8,
+    "operational": 8
+   },
+   "mlsPoints": 22,
+   "fps": 4275,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 1752,
+   "trucksInTransit": 12,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 76,
+    "minorPct": 23,
+    "nonCompliantPct": 1,
+    "incidents": 2,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D23",
+   "monthlyAllocationMt": 11070,
+   "nonNfsaShare": 0.25,
+   "mills": {
+    "total": 4,
+    "operational": 2
+   },
+   "mlsPoints": 15,
+   "fps": 5353,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 831,
+   "trucksInTransit": 8,
+   "trucksDelayed": 3,
+   "compliance": {
+    "compliantPct": 91,
+    "minorPct": 6,
+    "nonCompliantPct": 3,
+    "incidents": 0,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D24",
+   "monthlyAllocationMt": 19980,
+   "nonNfsaShare": 0.53,
+   "mills": {
+    "total": 4,
+    "operational": 4
+   },
+   "mlsPoints": 14,
+   "fps": 2663,
+   "fpsUnderWatch": 3,
+   "inTransitMt": 2031,
+   "trucksInTransit": 4,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 82,
+    "minorPct": 14,
+    "nonCompliantPct": 4,
+    "incidents": 2,
+    "anomalies": 2
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D25",
+   "monthlyAllocationMt": 18560,
+   "nonNfsaShare": 0.71,
+   "mills": {
+    "total": 9,
+    "operational": 7
+   },
+   "mlsPoints": 22,
+   "fps": 4424,
+   "fpsUnderWatch": 3,
+   "inTransitMt": 2055,
+   "trucksInTransit": 5,
+   "trucksDelayed": 3,
+   "compliance": {
+    "compliantPct": 76,
+    "minorPct": 21,
+    "nonCompliantPct": 3,
+    "incidents": 2,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  },
+  {
+   "districtId": "D26",
+   "monthlyAllocationMt": 14230,
+   "nonNfsaShare": 0.41000000000000003,
+   "mills": {
+    "total": 4,
+    "operational": 2
+   },
+   "mlsPoints": 16,
+   "fps": 4865,
+   "fpsUnderWatch": 0,
+   "inTransitMt": 1458,
+   "trucksInTransit": 9,
+   "trucksDelayed": 1,
+   "compliance": {
+    "compliantPct": 86,
+    "minorPct": 12,
+    "nonCompliantPct": 2,
+    "incidents": 3,
+    "anomalies": 0
+   },
+   "prov": "sim-ops"
+  }
+ ]
+}

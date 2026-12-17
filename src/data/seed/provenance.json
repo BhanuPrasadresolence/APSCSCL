@@ -1,0 +1,69 @@
+{
+ "_meta": {
+  "dataset": "Provenance registry",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "ref-geo",
+   "sim-ops",
+   "sim-master",
+   "sim-history",
+   "sim-rates",
+   "ref-design",
+   "user-local"
+  ]
+ },
+ "records": [
+  {
+   "id": "ref-geo",
+   "kind": "REFERENCE",
+   "label": "Public AP geography",
+   "source": "Public district / mandal names (26-district layout). Not verified against the APSCSCL master register.",
+   "asOf": "2022-04-04"
+  },
+  {
+   "id": "sim-ops",
+   "kind": "SIMULATED",
+   "label": "Simulated operating metric",
+   "source": "Seed generator (scripts/generate-seed.mjs). Demo values only — not APSCSCL measurements.",
+   "asOf": "2026-08-31"
+  },
+  {
+   "id": "sim-master",
+   "kind": "SIMULATED",
+   "label": "Simulated facility record",
+   "source": "Seed generator. Godown names, codes, capacities and contractors are illustrative.",
+   "asOf": "2026-08-31"
+  },
+  {
+   "id": "sim-history",
+   "kind": "SIMULATED",
+   "label": "Simulated history",
+   "source": "Seed generator. Back-cast periods derived from the simulated current cycle.",
+   "asOf": "2026-08-31"
+  },
+  {
+   "id": "sim-rates",
+   "kind": "SIMULATED",
+   "label": "Simulated rate card",
+   "source": "Seed generator. Freight and H&T rates are illustrative placeholders for the H&T master.",
+   "asOf": "2026-08-31"
+  },
+  {
+   "id": "ref-design",
+   "kind": "REFERENCE",
+   "label": "Reference design",
+   "source": "Wording / structure carried over from the reference prototype (Supply chain - Updated v68.html).",
+   "asOf": "2026-12-01"
+  },
+  {
+   "id": "user-local",
+   "kind": "USER_INPUT",
+   "label": "Entered in this browser",
+   "source": "Saved in browser localStorage by the demo provider. Not persisted to any server.",
+   "asOf": "2026-08-31"
+  }
+ ]
+}

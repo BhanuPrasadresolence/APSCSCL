@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "dataset": "Inter-district transfer requests",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "approvals": [
+  {
+   "id": "TR-2026-0141",
+   "fromDistrictId": "D08",
+   "toDistrictId": "D01",
+   "quantityMt": 3200,
+   "requestedBy": "East Godavari",
+   "requestedOn": "2026-08-21",
+   "status": "REVIEW",
+   "prov": "sim-ops"
+  },
+  {
+   "id": "TR-2026-0142",
+   "fromDistrictId": "D01",
+   "toDistrictId": "D02",
+   "quantityMt": 5400,
+   "requestedBy": "Head Office",
+   "requestedOn": "2026-08-22",
+   "status": "WAITING_SENDER",
+   "prov": "sim-ops"
+  },
+  {
+   "id": "TR-2026-0143",
+   "fromDistrictId": "D07",
+   "toDistrictId": "D01",
+   "quantityMt": 4100,
+   "requestedBy": "Head Office",
+   "requestedOn": "2026-08-24",
+   "status": "WAITING_SENDER",
+   "prov": "sim-ops"
+  },
+  {
+   "id": "TR-2026-0144",
+   "fromDistrictId": "D14",
+   "toDistrictId": "D17",
+   "quantityMt": 2600,
+   "requestedBy": "Prakasam",
+   "requestedOn": "2026-08-25",
+   "status": "REVIEW",
+   "prov": "sim-ops"
+  },
+  {
+   "id": "TR-2026-0139",
+   "fromDistrictId": "D11",
+   "toDistrictId": "D13",
+   "quantityMt": 1800,
+   "requestedBy": "Head Office",
+   "requestedOn": "2026-08-12",
+   "status": "APPROVED",
+   "prov": "sim-ops"
+  }
+ ]
+}

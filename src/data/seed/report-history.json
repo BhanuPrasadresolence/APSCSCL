@@ -1,0 +1,47 @@
+{
+ "_meta": {
+  "dataset": "Previously generated reports",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "records": [
+  {
+   "id": "R01",
+   "reportType": "statewide-position",
+   "scope": "Statewide",
+   "period": "FY 2026-27 · Kharif",
+   "format": "PDF",
+   "generatedOn": "2026-08-30T11:42:00",
+   "generatedBy": "VC & MD",
+   "status": "Completed",
+   "prov": "sim-ops"
+  },
+  {
+   "id": "R02",
+   "reportType": "storage-utilisation",
+   "scope": "Prakasam",
+   "period": "FY 2026-27 · Kharif",
+   "format": "CSV",
+   "generatedOn": "2026-08-30T10:18:00",
+   "generatedBy": "VC & MD",
+   "status": "Completed",
+   "prov": "sim-ops"
+  },
+  {
+   "id": "R03",
+   "reportType": "movement-summary",
+   "scope": "Statewide",
+   "period": "Aug 2026",
+   "format": "CSV",
+   "generatedOn": "2026-08-29T16:35:00",
+   "generatedBy": "Operations Team",
+   "status": "Completed",
+   "prov": "sim-ops"
+  }
+ ]
+}

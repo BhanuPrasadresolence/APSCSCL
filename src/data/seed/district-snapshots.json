@@ -1,0 +1,1185 @@
+{
+ "_meta": {
+  "dataset": "District stock / allocation by reporting period",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops",
+   "sim-history"
+  ]
+ },
+ "records": [
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D01",
+   "stockMt": 103724,
+   "monthlyAllocationMt": 29000,
+   "millsOutputMt": 48397,
+   "acknowledgedMt": 43578,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D02",
+   "stockMt": 83300,
+   "monthlyAllocationMt": 24470,
+   "millsOutputMt": 55410,
+   "acknowledgedMt": 50645,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D03",
+   "stockMt": 37054,
+   "monthlyAllocationMt": 16440,
+   "millsOutputMt": 26774,
+   "acknowledgedMt": 24510,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D04",
+   "stockMt": 31797,
+   "monthlyAllocationMt": 13830,
+   "millsOutputMt": 32191,
+   "acknowledgedMt": 30816,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D05",
+   "stockMt": 32302,
+   "monthlyAllocationMt": 27470,
+   "millsOutputMt": 50529,
+   "acknowledgedMt": 48163,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D06",
+   "stockMt": 24447,
+   "monthlyAllocationMt": 15740,
+   "millsOutputMt": 36913,
+   "acknowledgedMt": 35259,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D07",
+   "stockMt": 36778,
+   "monthlyAllocationMt": 29920,
+   "millsOutputMt": 59205,
+   "acknowledgedMt": 58560,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D08",
+   "stockMt": 61260,
+   "monthlyAllocationMt": 21340,
+   "millsOutputMt": 39253,
+   "acknowledgedMt": 38346,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D09",
+   "stockMt": 52959,
+   "monthlyAllocationMt": 15630,
+   "millsOutputMt": 25572,
+   "acknowledgedMt": 23829,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D10",
+   "stockMt": 92546,
+   "monthlyAllocationMt": 27570,
+   "millsOutputMt": 61902,
+   "acknowledgedMt": 56362,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D11",
+   "stockMt": 48090,
+   "monthlyAllocationMt": 15980,
+   "millsOutputMt": 36133,
+   "acknowledgedMt": 32703,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D12",
+   "stockMt": 31176,
+   "monthlyAllocationMt": 25080,
+   "millsOutputMt": 45527,
+   "acknowledgedMt": 44836,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D13",
+   "stockMt": 24739,
+   "monthlyAllocationMt": 7340,
+   "millsOutputMt": 13225,
+   "acknowledgedMt": 12883,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D14",
+   "stockMt": 16075,
+   "monthlyAllocationMt": 11890,
+   "millsOutputMt": 22977,
+   "acknowledgedMt": 22667,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D15",
+   "stockMt": 66386,
+   "monthlyAllocationMt": 22410,
+   "millsOutputMt": 48144,
+   "acknowledgedMt": 43950,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D16",
+   "stockMt": 46786,
+   "monthlyAllocationMt": 16870,
+   "millsOutputMt": 36444,
+   "acknowledgedMt": 33392,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D17",
+   "stockMt": 85547,
+   "monthlyAllocationMt": 25180,
+   "millsOutputMt": 53866,
+   "acknowledgedMt": 53142,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D18",
+   "stockMt": 65165,
+   "monthlyAllocationMt": 29880,
+   "millsOutputMt": 51940,
+   "acknowledgedMt": 50003,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D19",
+   "stockMt": 104953,
+   "monthlyAllocationMt": 28450,
+   "millsOutputMt": 61775,
+   "acknowledgedMt": 60407,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D20",
+   "stockMt": 54580,
+   "monthlyAllocationMt": 24010,
+   "millsOutputMt": 46957,
+   "acknowledgedMt": 45133,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D21",
+   "stockMt": 15652,
+   "monthlyAllocationMt": 11770,
+   "millsOutputMt": 26410,
+   "acknowledgedMt": 25022,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D22",
+   "stockMt": 37669,
+   "monthlyAllocationMt": 21730,
+   "millsOutputMt": 40219,
+   "acknowledgedMt": 37735,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D23",
+   "stockMt": 13301,
+   "monthlyAllocationMt": 11070,
+   "millsOutputMt": 23921,
+   "acknowledgedMt": 23407,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D24",
+   "stockMt": 52270,
+   "monthlyAllocationMt": 19980,
+   "millsOutputMt": 33914,
+   "acknowledgedMt": 32744,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D25",
+   "stockMt": 29844,
+   "monthlyAllocationMt": 18560,
+   "millsOutputMt": 33544,
+   "acknowledgedMt": 30212,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2026-27-KH",
+   "districtId": "D26",
+   "stockMt": 39966,
+   "monthlyAllocationMt": 14230,
+   "millsOutputMt": 31930,
+   "acknowledgedMt": 29945,
+   "prov": "sim-ops"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D01",
+   "stockMt": 120428,
+   "monthlyAllocationMt": 28370,
+   "millsOutputMt": 60915,
+   "acknowledgedMt": 57820,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D02",
+   "stockMt": 111500,
+   "monthlyAllocationMt": 22900,
+   "millsOutputMt": 37028,
+   "acknowledgedMt": 35044,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D03",
+   "stockMt": 46575,
+   "monthlyAllocationMt": 15510,
+   "millsOutputMt": 31127,
+   "acknowledgedMt": 29568,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D04",
+   "stockMt": 40987,
+   "monthlyAllocationMt": 12930,
+   "millsOutputMt": 25385,
+   "acknowledgedMt": 25096,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D05",
+   "stockMt": 38079,
+   "monthlyAllocationMt": 26370,
+   "millsOutputMt": 37365,
+   "acknowledgedMt": 36612,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D06",
+   "stockMt": 30374,
+   "monthlyAllocationMt": 15270,
+   "millsOutputMt": 30860,
+   "acknowledgedMt": 30265,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D07",
+   "stockMt": 43678,
+   "monthlyAllocationMt": 28410,
+   "millsOutputMt": 51589,
+   "acknowledgedMt": 48133,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D08",
+   "stockMt": 68431,
+   "monthlyAllocationMt": 20110,
+   "millsOutputMt": 36902,
+   "acknowledgedMt": 36531,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D09",
+   "stockMt": 70182,
+   "monthlyAllocationMt": 14960,
+   "millsOutputMt": 23580,
+   "acknowledgedMt": 22583,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D10",
+   "stockMt": 127494,
+   "monthlyAllocationMt": 27030,
+   "millsOutputMt": 43769,
+   "acknowledgedMt": 40129,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D11",
+   "stockMt": 54604,
+   "monthlyAllocationMt": 15770,
+   "millsOutputMt": 35009,
+   "acknowledgedMt": 32243,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D12",
+   "stockMt": 39516,
+   "monthlyAllocationMt": 24290,
+   "millsOutputMt": 46526,
+   "acknowledgedMt": 43786,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D13",
+   "stockMt": 31822,
+   "monthlyAllocationMt": 7070,
+   "millsOutputMt": 15613,
+   "acknowledgedMt": 15312,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D14",
+   "stockMt": 18308,
+   "monthlyAllocationMt": 11150,
+   "millsOutputMt": 19426,
+   "acknowledgedMt": 18279,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D15",
+   "stockMt": 72737,
+   "monthlyAllocationMt": 22490,
+   "millsOutputMt": 36228,
+   "acknowledgedMt": 34589,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D16",
+   "stockMt": 54180,
+   "monthlyAllocationMt": 16530,
+   "millsOutputMt": 27754,
+   "acknowledgedMt": 26338,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D17",
+   "stockMt": 112863,
+   "monthlyAllocationMt": 25250,
+   "millsOutputMt": 37890,
+   "acknowledgedMt": 36363,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D18",
+   "stockMt": 81872,
+   "monthlyAllocationMt": 29470,
+   "millsOutputMt": 51286,
+   "acknowledgedMt": 46871,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D19",
+   "stockMt": 141510,
+   "monthlyAllocationMt": 26920,
+   "millsOutputMt": 60392,
+   "acknowledgedMt": 58522,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D20",
+   "stockMt": 69704,
+   "monthlyAllocationMt": 23650,
+   "millsOutputMt": 46753,
+   "acknowledgedMt": 44731,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D21",
+   "stockMt": 17880,
+   "monthlyAllocationMt": 11380,
+   "millsOutputMt": 18748,
+   "acknowledgedMt": 18001,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D22",
+   "stockMt": 43042,
+   "monthlyAllocationMt": 21050,
+   "millsOutputMt": 40651,
+   "acknowledgedMt": 38469,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D23",
+   "stockMt": 15113,
+   "monthlyAllocationMt": 11110,
+   "millsOutputMt": 23018,
+   "acknowledgedMt": 21828,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D24",
+   "stockMt": 70134,
+   "monthlyAllocationMt": 20070,
+   "millsOutputMt": 34118,
+   "acknowledgedMt": 33336,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D25",
+   "stockMt": 39137,
+   "monthlyAllocationMt": 17330,
+   "millsOutputMt": 33737,
+   "acknowledgedMt": 33261,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-RB",
+   "districtId": "D26",
+   "stockMt": 47576,
+   "monthlyAllocationMt": 13700,
+   "millsOutputMt": 31030,
+   "acknowledgedMt": 28343,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D01",
+   "stockMt": 98789,
+   "monthlyAllocationMt": 26540,
+   "millsOutputMt": 50928,
+   "acknowledgedMt": 46211,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D02",
+   "stockMt": 74726,
+   "monthlyAllocationMt": 22990,
+   "millsOutputMt": 48339,
+   "acknowledgedMt": 47458,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D03",
+   "stockMt": 28649,
+   "monthlyAllocationMt": 15680,
+   "millsOutputMt": 34948,
+   "acknowledgedMt": 33523,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D04",
+   "stockMt": 24896,
+   "monthlyAllocationMt": 13030,
+   "millsOutputMt": 28716,
+   "acknowledgedMt": 27993,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D05",
+   "stockMt": 29985,
+   "monthlyAllocationMt": 25450,
+   "millsOutputMt": 52475,
+   "acknowledgedMt": 48624,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D06",
+   "stockMt": 17722,
+   "monthlyAllocationMt": 15290,
+   "millsOutputMt": 21188,
+   "acknowledgedMt": 20693,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D07",
+   "stockMt": 31807,
+   "monthlyAllocationMt": 27770,
+   "millsOutputMt": 63841,
+   "acknowledgedMt": 58669,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D08",
+   "stockMt": 50265,
+   "monthlyAllocationMt": 19770,
+   "millsOutputMt": 45055,
+   "acknowledgedMt": 43792,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D09",
+   "stockMt": 48953,
+   "monthlyAllocationMt": 14700,
+   "millsOutputMt": 24145,
+   "acknowledgedMt": 21999,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D10",
+   "stockMt": 84497,
+   "monthlyAllocationMt": 26910,
+   "millsOutputMt": 52939,
+   "acknowledgedMt": 51548,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D11",
+   "stockMt": 44454,
+   "monthlyAllocationMt": 14970,
+   "millsOutputMt": 34407,
+   "acknowledgedMt": 33722,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D12",
+   "stockMt": 27164,
+   "monthlyAllocationMt": 23740,
+   "millsOutputMt": 50439,
+   "acknowledgedMt": 49892,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D13",
+   "stockMt": 19942,
+   "monthlyAllocationMt": 7160,
+   "millsOutputMt": 12616,
+   "acknowledgedMt": 11871,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D14",
+   "stockMt": 13429,
+   "monthlyAllocationMt": 11200,
+   "millsOutputMt": 14859,
+   "acknowledgedMt": 13521,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D15",
+   "stockMt": 53899,
+   "monthlyAllocationMt": 21880,
+   "millsOutputMt": 38678,
+   "acknowledgedMt": 38222,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D16",
+   "stockMt": 42134,
+   "monthlyAllocationMt": 16590,
+   "millsOutputMt": 36534,
+   "acknowledgedMt": 34938,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D17",
+   "stockMt": 74591,
+   "monthlyAllocationMt": 24330,
+   "millsOutputMt": 42121,
+   "acknowledgedMt": 39851,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D18",
+   "stockMt": 60983,
+   "monthlyAllocationMt": 28000,
+   "millsOutputMt": 38720,
+   "acknowledgedMt": 35796,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D19",
+   "stockMt": 80399,
+   "monthlyAllocationMt": 26930,
+   "millsOutputMt": 43410,
+   "acknowledgedMt": 42868,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D20",
+   "stockMt": 43678,
+   "monthlyAllocationMt": 21970,
+   "millsOutputMt": 31273,
+   "acknowledgedMt": 28788,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D21",
+   "stockMt": 14951,
+   "monthlyAllocationMt": 11170,
+   "millsOutputMt": 16824,
+   "acknowledgedMt": 16471,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D22",
+   "stockMt": 30462,
+   "monthlyAllocationMt": 20940,
+   "millsOutputMt": 42628,
+   "acknowledgedMt": 41474,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D23",
+   "stockMt": 12336,
+   "monthlyAllocationMt": 10750,
+   "millsOutputMt": 20859,
+   "acknowledgedMt": 19940,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D24",
+   "stockMt": 41696,
+   "monthlyAllocationMt": 19630,
+   "millsOutputMt": 34715,
+   "acknowledgedMt": 31346,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D25",
+   "stockMt": 24406,
+   "monthlyAllocationMt": 17690,
+   "millsOutputMt": 41718,
+   "acknowledgedMt": 40296,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2025-26-KH",
+   "districtId": "D26",
+   "stockMt": 34781,
+   "monthlyAllocationMt": 13580,
+   "millsOutputMt": 24716,
+   "acknowledgedMt": 24183,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D01",
+   "stockMt": 116740,
+   "monthlyAllocationMt": 26100,
+   "millsOutputMt": 56930,
+   "acknowledgedMt": 54948,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D02",
+   "stockMt": 96479,
+   "monthlyAllocationMt": 22090,
+   "millsOutputMt": 42960,
+   "acknowledgedMt": 41554,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D03",
+   "stockMt": 41014,
+   "monthlyAllocationMt": 14950,
+   "millsOutputMt": 20561,
+   "acknowledgedMt": 19646,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D04",
+   "stockMt": 32566,
+   "monthlyAllocationMt": 12490,
+   "millsOutputMt": 21968,
+   "acknowledgedMt": 21555,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D05",
+   "stockMt": 32426,
+   "monthlyAllocationMt": 26090,
+   "millsOutputMt": 32173,
+   "acknowledgedMt": 29673,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D06",
+   "stockMt": 26317,
+   "monthlyAllocationMt": 14200,
+   "millsOutputMt": 20339,
+   "acknowledgedMt": 18546,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D07",
+   "stockMt": 43196,
+   "monthlyAllocationMt": 28180,
+   "millsOutputMt": 42978,
+   "acknowledgedMt": 40372,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D08",
+   "stockMt": 61110,
+   "monthlyAllocationMt": 20430,
+   "millsOutputMt": 29263,
+   "acknowledgedMt": 28900,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D09",
+   "stockMt": 58208,
+   "monthlyAllocationMt": 13960,
+   "millsOutputMt": 21887,
+   "acknowledgedMt": 20513,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D10",
+   "stockMt": 118056,
+   "monthlyAllocationMt": 25780,
+   "millsOutputMt": 38823,
+   "acknowledgedMt": 36972,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D11",
+   "stockMt": 60548,
+   "monthlyAllocationMt": 15420,
+   "millsOutputMt": 28987,
+   "acknowledgedMt": 27389,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D12",
+   "stockMt": 35150,
+   "monthlyAllocationMt": 22620,
+   "millsOutputMt": 48428,
+   "acknowledgedMt": 45915,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D13",
+   "stockMt": 26000,
+   "monthlyAllocationMt": 6950,
+   "millsOutputMt": 11035,
+   "acknowledgedMt": 9995,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D14",
+   "stockMt": 18252,
+   "monthlyAllocationMt": 10770,
+   "millsOutputMt": 23511,
+   "acknowledgedMt": 23138,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D15",
+   "stockMt": 76908,
+   "monthlyAllocationMt": 21300,
+   "millsOutputMt": 34252,
+   "acknowledgedMt": 31200,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D16",
+   "stockMt": 53058,
+   "monthlyAllocationMt": 15430,
+   "millsOutputMt": 24950,
+   "acknowledgedMt": 24097,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D17",
+   "stockMt": 85711,
+   "monthlyAllocationMt": 23190,
+   "millsOutputMt": 49728,
+   "acknowledgedMt": 46273,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D18",
+   "stockMt": 76045,
+   "monthlyAllocationMt": 26890,
+   "millsOutputMt": 47411,
+   "acknowledgedMt": 43136,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D19",
+   "stockMt": 129338,
+   "monthlyAllocationMt": 25490,
+   "millsOutputMt": 49301,
+   "acknowledgedMt": 47224,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D20",
+   "stockMt": 59620,
+   "monthlyAllocationMt": 22100,
+   "millsOutputMt": 32069,
+   "acknowledgedMt": 29375,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D21",
+   "stockMt": 17482,
+   "monthlyAllocationMt": 11140,
+   "millsOutputMt": 19758,
+   "acknowledgedMt": 17832,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D22",
+   "stockMt": 39280,
+   "monthlyAllocationMt": 19780,
+   "millsOutputMt": 39410,
+   "acknowledgedMt": 38391,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D23",
+   "stockMt": 16020,
+   "monthlyAllocationMt": 10420,
+   "millsOutputMt": 16942,
+   "acknowledgedMt": 15739,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D24",
+   "stockMt": 54639,
+   "monthlyAllocationMt": 18460,
+   "millsOutputMt": 28654,
+   "acknowledgedMt": 28287,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D25",
+   "stockMt": 36621,
+   "monthlyAllocationMt": 17910,
+   "millsOutputMt": 38902,
+   "acknowledgedMt": 37863,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-RB",
+   "districtId": "D26",
+   "stockMt": 53492,
+   "monthlyAllocationMt": 12770,
+   "millsOutputMt": 30632,
+   "acknowledgedMt": 29670,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D01",
+   "stockMt": 75485,
+   "monthlyAllocationMt": 25930,
+   "millsOutputMt": 45034,
+   "acknowledgedMt": 42908,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D02",
+   "stockMt": 73793,
+   "monthlyAllocationMt": 22040,
+   "millsOutputMt": 44921,
+   "acknowledgedMt": 41086,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D03",
+   "stockMt": 34779,
+   "monthlyAllocationMt": 15180,
+   "millsOutputMt": 35369,
+   "acknowledgedMt": 32803,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D04",
+   "stockMt": 20851,
+   "monthlyAllocationMt": 12760,
+   "millsOutputMt": 23045,
+   "acknowledgedMt": 21333,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D05",
+   "stockMt": 25808,
+   "monthlyAllocationMt": 25950,
+   "millsOutputMt": 41093,
+   "acknowledgedMt": 37337,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D06",
+   "stockMt": 21063,
+   "monthlyAllocationMt": 13770,
+   "millsOutputMt": 19690,
+   "acknowledgedMt": 17784,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D07",
+   "stockMt": 27366,
+   "monthlyAllocationMt": 28110,
+   "millsOutputMt": 45979,
+   "acknowledgedMt": 41565,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D08",
+   "stockMt": 47390,
+   "monthlyAllocationMt": 20200,
+   "millsOutputMt": 29777,
+   "acknowledgedMt": 28612,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D09",
+   "stockMt": 41882,
+   "monthlyAllocationMt": 14620,
+   "millsOutputMt": 21698,
+   "acknowledgedMt": 20643,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D10",
+   "stockMt": 66221,
+   "monthlyAllocationMt": 25830,
+   "millsOutputMt": 35857,
+   "acknowledgedMt": 32499,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D11",
+   "stockMt": 41687,
+   "monthlyAllocationMt": 14910,
+   "millsOutputMt": 23461,
+   "acknowledgedMt": 22101,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D12",
+   "stockMt": 24096,
+   "monthlyAllocationMt": 23490,
+   "millsOutputMt": 29826,
+   "acknowledgedMt": 28514,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D13",
+   "stockMt": 21808,
+   "monthlyAllocationMt": 6520,
+   "millsOutputMt": 14276,
+   "acknowledgedMt": 13654,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D14",
+   "stockMt": 11750,
+   "monthlyAllocationMt": 10700,
+   "millsOutputMt": 18184,
+   "acknowledgedMt": 17146,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D15",
+   "stockMt": 52757,
+   "monthlyAllocationMt": 20930,
+   "millsOutputMt": 36362,
+   "acknowledgedMt": 33085,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D16",
+   "stockMt": 37559,
+   "monthlyAllocationMt": 15440,
+   "millsOutputMt": 26196,
+   "acknowledgedMt": 24553,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D17",
+   "stockMt": 69623,
+   "monthlyAllocationMt": 22360,
+   "millsOutputMt": 28700,
+   "acknowledgedMt": 26554,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D18",
+   "stockMt": 54016,
+   "monthlyAllocationMt": 26250,
+   "millsOutputMt": 42175,
+   "acknowledgedMt": 38907,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D19",
+   "stockMt": 84805,
+   "monthlyAllocationMt": 25830,
+   "millsOutputMt": 35559,
+   "acknowledgedMt": 34832,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D20",
+   "stockMt": 41729,
+   "monthlyAllocationMt": 21430,
+   "millsOutputMt": 43725,
+   "acknowledgedMt": 42123,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D21",
+   "stockMt": 10796,
+   "monthlyAllocationMt": 10970,
+   "millsOutputMt": 14385,
+   "acknowledgedMt": 13935,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D22",
+   "stockMt": 31495,
+   "monthlyAllocationMt": 19880,
+   "millsOutputMt": 33969,
+   "acknowledgedMt": 31253,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D23",
+   "stockMt": 11308,
+   "monthlyAllocationMt": 10260,
+   "millsOutputMt": 21121,
+   "acknowledgedMt": 19570,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D24",
+   "stockMt": 43266,
+   "monthlyAllocationMt": 18200,
+   "millsOutputMt": 29245,
+   "acknowledgedMt": 27122,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D25",
+   "stockMt": 22641,
+   "monthlyAllocationMt": 17520,
+   "millsOutputMt": 29260,
+   "acknowledgedMt": 27847,
+   "prov": "sim-history"
+  },
+  {
+   "periodId": "2024-25-KH",
+   "districtId": "D26",
+   "stockMt": 27593,
+   "monthlyAllocationMt": 13270,
+   "millsOutputMt": 24482,
+   "acknowledgedMt": 23243,
+   "prov": "sim-history"
+  }
+ ]
+}

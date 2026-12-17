@@ -1,0 +1,3128 @@
+{
+ "_meta": {
+  "dataset": "Godown physical condition",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "records": [
+  {
+   "godownId": "G0001",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-28",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0002",
+   "condition": "Fair",
+   "lastInspected": "2026-07-10",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0003",
+   "condition": "Fair",
+   "lastInspected": "2026-08-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0004",
+   "condition": "Good",
+   "lastInspected": "2026-07-18",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0005",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-13",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0006",
+   "condition": "Fair",
+   "lastInspected": "2026-07-19",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0007",
+   "condition": "Fair",
+   "lastInspected": "2026-07-24",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0008",
+   "condition": "Fair",
+   "lastInspected": "2026-07-18",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0009",
+   "condition": "Good",
+   "lastInspected": "2026-05-16",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0010",
+   "condition": "Fair",
+   "lastInspected": "2026-06-19",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0011",
+   "condition": "Good",
+   "lastInspected": "2026-06-10",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0012",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-12",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0013",
+   "condition": "Fair",
+   "lastInspected": "2026-07-08",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0014",
+   "condition": "Fair",
+   "lastInspected": "2026-07-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0015",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-06",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0016",
+   "condition": "Fair",
+   "lastInspected": "2026-06-21",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0017",
+   "condition": "Fair",
+   "lastInspected": "2026-05-27",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0018",
+   "condition": "Good",
+   "lastInspected": "2026-07-15",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0019",
+   "condition": "Fair",
+   "lastInspected": "2026-05-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0020",
+   "condition": "Fair",
+   "lastInspected": "2026-08-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0021",
+   "condition": "Fair",
+   "lastInspected": "2026-06-12",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0022",
+   "condition": "Fair",
+   "lastInspected": "2026-07-24",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0023",
+   "condition": "Good",
+   "lastInspected": "2026-05-23",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0024",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-16",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0025",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-07",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0026",
+   "condition": "Good",
+   "lastInspected": "2026-05-09",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0027",
+   "condition": "Good",
+   "lastInspected": "2026-05-13",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0028",
+   "condition": "Good",
+   "lastInspected": "2026-05-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0029",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-18",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0030",
+   "condition": "Good",
+   "lastInspected": "2026-05-07",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0031",
+   "condition": "Good",
+   "lastInspected": "2026-08-11",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0032",
+   "condition": "Fair",
+   "lastInspected": "2026-06-09",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0033",
+   "condition": "Good",
+   "lastInspected": "2026-05-07",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0034",
+   "condition": "Fair",
+   "lastInspected": "2026-07-05",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0035",
+   "condition": "Good",
+   "lastInspected": "2026-07-17",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0036",
+   "condition": "Good",
+   "lastInspected": "2026-08-25",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0037",
+   "condition": "Good",
+   "lastInspected": "2026-06-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0038",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-18",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0039",
+   "condition": "Fair",
+   "lastInspected": "2026-07-19",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0040",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-02",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0041",
+   "condition": "Good",
+   "lastInspected": "2026-07-18",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0042",
+   "condition": "Good",
+   "lastInspected": "2026-06-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0043",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-18",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0044",
+   "condition": "Fair",
+   "lastInspected": "2026-08-10",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0045",
+   "condition": "Good",
+   "lastInspected": "2026-06-22",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0046",
+   "condition": "Good",
+   "lastInspected": "2026-06-09",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0047",
+   "condition": "Good",
+   "lastInspected": "2026-07-09",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0048",
+   "condition": "Fair",
+   "lastInspected": "2026-05-14",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0049",
+   "condition": "Fair",
+   "lastInspected": "2026-08-17",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0050",
+   "condition": "Good",
+   "lastInspected": "2026-08-15",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0051",
+   "condition": "Good",
+   "lastInspected": "2026-08-18",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0052",
+   "condition": "Fair",
+   "lastInspected": "2026-06-17",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0053",
+   "condition": "Fair",
+   "lastInspected": "2026-06-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0054",
+   "condition": "Good",
+   "lastInspected": "2026-05-07",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0055",
+   "condition": "Fair",
+   "lastInspected": "2026-05-18",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0056",
+   "condition": "Fair",
+   "lastInspected": "2026-08-17",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0057",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-24",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0058",
+   "condition": "Fair",
+   "lastInspected": "2026-07-24",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0059",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-27",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0060",
+   "condition": "Fair",
+   "lastInspected": "2026-05-09",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0061",
+   "condition": "Fair",
+   "lastInspected": "2026-05-27",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0062",
+   "condition": "Fair",
+   "lastInspected": "2026-06-19",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0063",
+   "condition": "Good",
+   "lastInspected": "2026-06-28",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0064",
+   "condition": "Fair",
+   "lastInspected": "2026-06-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0065",
+   "condition": "Good",
+   "lastInspected": "2026-05-09",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0066",
+   "condition": "Good",
+   "lastInspected": "2026-05-20",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0067",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-16",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0068",
+   "condition": "Fair",
+   "lastInspected": "2026-05-16",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0069",
+   "condition": "Good",
+   "lastInspected": "2026-08-06",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0070",
+   "condition": "Fair",
+   "lastInspected": "2026-05-17",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0071",
+   "condition": "Fair",
+   "lastInspected": "2026-05-16",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0072",
+   "condition": "Good",
+   "lastInspected": "2026-06-12",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0073",
+   "condition": "Fair",
+   "lastInspected": "2026-06-13",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0074",
+   "condition": "Good",
+   "lastInspected": "2026-08-17",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0075",
+   "condition": "Good",
+   "lastInspected": "2026-05-22",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0076",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-10",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0077",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-18",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0078",
+   "condition": "Good",
+   "lastInspected": "2026-05-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0079",
+   "condition": "Fair",
+   "lastInspected": "2026-06-25",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0080",
+   "condition": "Good",
+   "lastInspected": "2026-07-27",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0081",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-13",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0082",
+   "condition": "Fair",
+   "lastInspected": "2026-06-06",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0083",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-14",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0084",
+   "condition": "Good",
+   "lastInspected": "2026-08-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0085",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-28",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0086",
+   "condition": "Good",
+   "lastInspected": "2026-05-12",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0087",
+   "condition": "Fair",
+   "lastInspected": "2026-07-07",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0088",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-08",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0089",
+   "condition": "Fair",
+   "lastInspected": "2026-05-15",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0090",
+   "condition": "Fair",
+   "lastInspected": "2026-07-01",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0091",
+   "condition": "Good",
+   "lastInspected": "2026-05-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0092",
+   "condition": "Good",
+   "lastInspected": "2026-06-20",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0093",
+   "condition": "Fair",
+   "lastInspected": "2026-08-08",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0094",
+   "condition": "Good",
+   "lastInspected": "2026-07-25",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0095",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-08",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0096",
+   "condition": "Fair",
+   "lastInspected": "2026-05-06",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0097",
+   "condition": "Fair",
+   "lastInspected": "2026-05-15",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0098",
+   "condition": "Fair",
+   "lastInspected": "2026-07-25",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0099",
+   "condition": "Fair",
+   "lastInspected": "2026-05-07",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0100",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-08",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0101",
+   "condition": "Good",
+   "lastInspected": "2026-06-27",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0102",
+   "condition": "Fair",
+   "lastInspected": "2026-05-26",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0103",
+   "condition": "Fair",
+   "lastInspected": "2026-05-14",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0104",
+   "condition": "Good",
+   "lastInspected": "2026-05-12",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0105",
+   "condition": "Fair",
+   "lastInspected": "2026-07-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0106",
+   "condition": "Good",
+   "lastInspected": "2026-07-21",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0107",
+   "condition": "Good",
+   "lastInspected": "2026-05-15",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0108",
+   "condition": "Good",
+   "lastInspected": "2026-07-20",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0109",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-13",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0110",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-23",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0111",
+   "condition": "Good",
+   "lastInspected": "2026-08-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0112",
+   "condition": "Fair",
+   "lastInspected": "2026-06-09",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0113",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-20",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0114",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-21",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0115",
+   "condition": "Fair",
+   "lastInspected": "2026-06-03",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0116",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0117",
+   "condition": "Fair",
+   "lastInspected": "2026-07-27",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0118",
+   "condition": "Fair",
+   "lastInspected": "2026-07-10",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0119",
+   "condition": "Fair",
+   "lastInspected": "2026-08-10",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0120",
+   "condition": "Fair",
+   "lastInspected": "2026-08-12",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0121",
+   "condition": "Fair",
+   "lastInspected": "2026-06-03",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0122",
+   "condition": "Good",
+   "lastInspected": "2026-06-23",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0123",
+   "condition": "Good",
+   "lastInspected": "2026-07-09",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0124",
+   "condition": "Good",
+   "lastInspected": "2026-08-11",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0125",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0126",
+   "condition": "Fair",
+   "lastInspected": "2026-06-08",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0127",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-08",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0128",
+   "condition": "Good",
+   "lastInspected": "2026-05-16",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0129",
+   "condition": "Fair",
+   "lastInspected": "2026-07-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0130",
+   "condition": "Good",
+   "lastInspected": "2026-08-16",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0140",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-03",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0150",
+   "condition": "Fair",
+   "lastInspected": "2026-08-25",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0148",
+   "condition": "Fair",
+   "lastInspected": "2026-06-18",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0149",
+   "condition": "Fair",
+   "lastInspected": "2026-08-18",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0139",
+   "condition": "Good",
+   "lastInspected": "2026-05-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0143",
+   "condition": "Good",
+   "lastInspected": "2026-05-14",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0141",
+   "condition": "Good",
+   "lastInspected": "2026-08-04",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0132",
+   "condition": "Fair",
+   "lastInspected": "2026-06-23",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0142",
+   "condition": "Fair",
+   "lastInspected": "2026-07-05",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0151",
+   "condition": "Fair",
+   "lastInspected": "2026-07-01",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0144",
+   "condition": "Good",
+   "lastInspected": "2026-07-21",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0135",
+   "condition": "Good",
+   "lastInspected": "2026-06-05",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0146",
+   "condition": "Good",
+   "lastInspected": "2026-07-17",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0138",
+   "condition": "Fair",
+   "lastInspected": "2026-05-13",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0145",
+   "condition": "Good",
+   "lastInspected": "2026-08-16",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0136",
+   "condition": "Good",
+   "lastInspected": "2026-05-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0133",
+   "condition": "Good",
+   "lastInspected": "2026-06-19",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0147",
+   "condition": "Fair",
+   "lastInspected": "2026-07-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0131",
+   "condition": "Good",
+   "lastInspected": "2026-05-24",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0134",
+   "condition": "Good",
+   "lastInspected": "2026-06-24",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0137",
+   "condition": "Good",
+   "lastInspected": "2026-05-01",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0152",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-05",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0153",
+   "condition": "Fair",
+   "lastInspected": "2026-08-13",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0154",
+   "condition": "Fair",
+   "lastInspected": "2026-05-08",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0155",
+   "condition": "Fair",
+   "lastInspected": "2026-05-18",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0156",
+   "condition": "Good",
+   "lastInspected": "2026-05-13",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0157",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-20",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0158",
+   "condition": "Good",
+   "lastInspected": "2026-05-27",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0159",
+   "condition": "Fair",
+   "lastInspected": "2026-08-06",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0160",
+   "condition": "Fair",
+   "lastInspected": "2026-05-24",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0161",
+   "condition": "Good",
+   "lastInspected": "2026-06-04",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0162",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-06",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0163",
+   "condition": "Good",
+   "lastInspected": "2026-06-27",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0164",
+   "condition": "Good",
+   "lastInspected": "2026-07-11",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0165",
+   "condition": "Fair",
+   "lastInspected": "2026-07-09",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0166",
+   "condition": "Fair",
+   "lastInspected": "2026-06-21",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0167",
+   "condition": "Good",
+   "lastInspected": "2026-07-27",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0168",
+   "condition": "Good",
+   "lastInspected": "2026-05-13",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0169",
+   "condition": "Fair",
+   "lastInspected": "2026-05-14",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0170",
+   "condition": "Good",
+   "lastInspected": "2026-05-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0171",
+   "condition": "Good",
+   "lastInspected": "2026-07-04",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0172",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-16",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0173",
+   "condition": "Fair",
+   "lastInspected": "2026-08-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0174",
+   "condition": "Good",
+   "lastInspected": "2026-08-20",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0175",
+   "condition": "Fair",
+   "lastInspected": "2026-08-24",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0176",
+   "condition": "Good",
+   "lastInspected": "2026-05-14",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0177",
+   "condition": "Good",
+   "lastInspected": "2026-07-23",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0178",
+   "condition": "Good",
+   "lastInspected": "2026-05-19",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0179",
+   "condition": "Good",
+   "lastInspected": "2026-06-26",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0180",
+   "condition": "Good",
+   "lastInspected": "2026-06-02",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0181",
+   "condition": "Fair",
+   "lastInspected": "2026-05-26",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0182",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-14",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0183",
+   "condition": "Fair",
+   "lastInspected": "2026-05-06",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0184",
+   "condition": "Good",
+   "lastInspected": "2026-05-23",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0185",
+   "condition": "Good",
+   "lastInspected": "2026-06-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0186",
+   "condition": "Fair",
+   "lastInspected": "2026-06-23",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0187",
+   "condition": "Good",
+   "lastInspected": "2026-06-19",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0188",
+   "condition": "Fair",
+   "lastInspected": "2026-05-08",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0189",
+   "condition": "Fair",
+   "lastInspected": "2026-07-27",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0190",
+   "condition": "Fair",
+   "lastInspected": "2026-05-18",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0191",
+   "condition": "Fair",
+   "lastInspected": "2026-07-21",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0192",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-03",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0193",
+   "condition": "Good",
+   "lastInspected": "2026-05-11",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0194",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-04",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0195",
+   "condition": "Fair",
+   "lastInspected": "2026-05-16",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0196",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-25",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0197",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0198",
+   "condition": "Good",
+   "lastInspected": "2026-07-24",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0199",
+   "condition": "Good",
+   "lastInspected": "2026-05-24",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0200",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-09",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0201",
+   "condition": "Good",
+   "lastInspected": "2026-05-28",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0202",
+   "condition": "Fair",
+   "lastInspected": "2026-07-15",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0203",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-07",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0204",
+   "condition": "Good",
+   "lastInspected": "2026-05-08",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0205",
+   "condition": "Fair",
+   "lastInspected": "2026-08-28",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0206",
+   "condition": "Good",
+   "lastInspected": "2026-07-07",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0207",
+   "condition": "Good",
+   "lastInspected": "2026-06-06",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0208",
+   "condition": "Fair",
+   "lastInspected": "2026-06-04",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0209",
+   "condition": "Fair",
+   "lastInspected": "2026-05-20",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0210",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0211",
+   "condition": "Good",
+   "lastInspected": "2026-05-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0212",
+   "condition": "Fair",
+   "lastInspected": "2026-07-14",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0213",
+   "condition": "Good",
+   "lastInspected": "2026-05-14",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0214",
+   "condition": "Good",
+   "lastInspected": "2026-06-24",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0215",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-07",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0216",
+   "condition": "Fair",
+   "lastInspected": "2026-07-27",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0217",
+   "condition": "Good",
+   "lastInspected": "2026-08-02",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0218",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-06",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0219",
+   "condition": "Fair",
+   "lastInspected": "2026-08-10",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0220",
+   "condition": "Fair",
+   "lastInspected": "2026-07-03",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0221",
+   "condition": "Fair",
+   "lastInspected": "2026-07-26",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0222",
+   "condition": "Good",
+   "lastInspected": "2026-05-23",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0223",
+   "condition": "Fair",
+   "lastInspected": "2026-05-25",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0224",
+   "condition": "Fair",
+   "lastInspected": "2026-07-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0225",
+   "condition": "Fair",
+   "lastInspected": "2026-07-04",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0226",
+   "condition": "Good",
+   "lastInspected": "2026-08-13",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0227",
+   "condition": "Good",
+   "lastInspected": "2026-07-14",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0228",
+   "condition": "Fair",
+   "lastInspected": "2026-05-03",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0229",
+   "condition": "Fair",
+   "lastInspected": "2026-08-19",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0230",
+   "condition": "Good",
+   "lastInspected": "2026-08-15",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0231",
+   "condition": "Fair",
+   "lastInspected": "2026-07-11",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0232",
+   "condition": "Fair",
+   "lastInspected": "2026-06-19",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0233",
+   "condition": "Good",
+   "lastInspected": "2026-08-05",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0234",
+   "condition": "Good",
+   "lastInspected": "2026-08-06",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0235",
+   "condition": "Fair",
+   "lastInspected": "2026-07-15",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0236",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-13",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0237",
+   "condition": "Fair",
+   "lastInspected": "2026-07-27",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0238",
+   "condition": "Fair",
+   "lastInspected": "2026-06-22",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0239",
+   "condition": "Good",
+   "lastInspected": "2026-08-28",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0240",
+   "condition": "Good",
+   "lastInspected": "2026-06-01",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0241",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-25",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0242",
+   "condition": "Good",
+   "lastInspected": "2026-06-20",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0243",
+   "condition": "Fair",
+   "lastInspected": "2026-07-02",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0244",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0245",
+   "condition": "Good",
+   "lastInspected": "2026-06-28",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0246",
+   "condition": "Fair",
+   "lastInspected": "2026-07-27",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0247",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-21",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0248",
+   "condition": "Fair",
+   "lastInspected": "2026-08-11",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0249",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-08",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0250",
+   "condition": "Fair",
+   "lastInspected": "2026-08-24",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0251",
+   "condition": "Good",
+   "lastInspected": "2026-06-17",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0252",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-01",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0253",
+   "condition": "Fair",
+   "lastInspected": "2026-07-18",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0254",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-24",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0255",
+   "condition": "Good",
+   "lastInspected": "2026-07-01",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0256",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-02",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0257",
+   "condition": "Good",
+   "lastInspected": "2026-07-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0258",
+   "condition": "Fair",
+   "lastInspected": "2026-06-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0259",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-05",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0260",
+   "condition": "Fair",
+   "lastInspected": "2026-05-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0261",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-24",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0262",
+   "condition": "Fair",
+   "lastInspected": "2026-06-07",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0263",
+   "condition": "Fair",
+   "lastInspected": "2026-06-25",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0264",
+   "condition": "Fair",
+   "lastInspected": "2026-07-14",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0265",
+   "condition": "Good",
+   "lastInspected": "2026-08-21",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0266",
+   "condition": "Good",
+   "lastInspected": "2026-08-02",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0267",
+   "condition": "Fair",
+   "lastInspected": "2026-08-21",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0268",
+   "condition": "Fair",
+   "lastInspected": "2026-08-17",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0269",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-23",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0270",
+   "condition": "Fair",
+   "lastInspected": "2026-08-02",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0271",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-08",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0272",
+   "condition": "Good",
+   "lastInspected": "2026-07-25",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0273",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-22",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0274",
+   "condition": "Good",
+   "lastInspected": "2026-08-22",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0275",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0276",
+   "condition": "Fair",
+   "lastInspected": "2026-07-07",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0277",
+   "condition": "Good",
+   "lastInspected": "2026-08-26",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0278",
+   "condition": "Good",
+   "lastInspected": "2026-05-02",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0279",
+   "condition": "Fair",
+   "lastInspected": "2026-08-02",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0280",
+   "condition": "Fair",
+   "lastInspected": "2026-07-24",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0281",
+   "condition": "Fair",
+   "lastInspected": "2026-05-10",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0282",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-19",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0283",
+   "condition": "Good",
+   "lastInspected": "2026-08-23",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0284",
+   "condition": "Good",
+   "lastInspected": "2026-07-02",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0285",
+   "condition": "Fair",
+   "lastInspected": "2026-06-18",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0286",
+   "condition": "Fair",
+   "lastInspected": "2026-08-26",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0287",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-18",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0288",
+   "condition": "Good",
+   "lastInspected": "2026-08-27",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0289",
+   "condition": "Fair",
+   "lastInspected": "2026-08-12",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0290",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-06",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0291",
+   "condition": "Fair",
+   "lastInspected": "2026-06-13",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0292",
+   "condition": "Fair",
+   "lastInspected": "2026-06-18",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0293",
+   "condition": "Fair",
+   "lastInspected": "2026-05-28",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0294",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-02",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0295",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-11",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0296",
+   "condition": "Good",
+   "lastInspected": "2026-07-16",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0297",
+   "condition": "Good",
+   "lastInspected": "2026-07-21",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0298",
+   "condition": "Fair",
+   "lastInspected": "2026-06-10",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0299",
+   "condition": "Fair",
+   "lastInspected": "2026-06-23",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0300",
+   "condition": "Fair",
+   "lastInspected": "2026-06-03",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0301",
+   "condition": "Fair",
+   "lastInspected": "2026-06-03",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0302",
+   "condition": "Good",
+   "lastInspected": "2026-08-27",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0303",
+   "condition": "Good",
+   "lastInspected": "2026-05-14",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0304",
+   "condition": "Fair",
+   "lastInspected": "2026-07-11",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0305",
+   "condition": "Good",
+   "lastInspected": "2026-07-07",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0306",
+   "condition": "Good",
+   "lastInspected": "2026-06-08",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0307",
+   "condition": "Good",
+   "lastInspected": "2026-05-04",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0308",
+   "condition": "Good",
+   "lastInspected": "2026-05-01",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0309",
+   "condition": "Good",
+   "lastInspected": "2026-05-16",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0310",
+   "condition": "Good",
+   "lastInspected": "2026-07-28",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0311",
+   "condition": "Good",
+   "lastInspected": "2026-07-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0312",
+   "condition": "Good",
+   "lastInspected": "2026-06-17",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0313",
+   "condition": "Fair",
+   "lastInspected": "2026-06-28",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0314",
+   "condition": "Good",
+   "lastInspected": "2026-05-26",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0315",
+   "condition": "Fair",
+   "lastInspected": "2026-06-03",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0316",
+   "condition": "Fair",
+   "lastInspected": "2026-08-14",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0317",
+   "condition": "Good",
+   "lastInspected": "2026-08-10",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0318",
+   "condition": "Fair",
+   "lastInspected": "2026-08-19",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0319",
+   "condition": "Fair",
+   "lastInspected": "2026-08-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0320",
+   "condition": "Good",
+   "lastInspected": "2026-08-15",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0321",
+   "condition": "Fair",
+   "lastInspected": "2026-05-21",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0322",
+   "condition": "Good",
+   "lastInspected": "2026-05-19",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0323",
+   "condition": "Fair",
+   "lastInspected": "2026-08-22",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0324",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-04",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0325",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-12",
+   "roof": "Minor leaks",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0326",
+   "condition": "Good",
+   "lastInspected": "2026-05-07",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0327",
+   "condition": "Fair",
+   "lastInspected": "2026-06-20",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0328",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-08-01",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0329",
+   "condition": "Good",
+   "lastInspected": "2026-07-23",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0330",
+   "condition": "Fair",
+   "lastInspected": "2026-07-14",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0331",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-07-22",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0332",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-17",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0333",
+   "condition": "Fair",
+   "lastInspected": "2026-06-26",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": true,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0334",
+   "condition": "Good",
+   "lastInspected": "2026-05-17",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0335",
+   "condition": "Good",
+   "lastInspected": "2026-06-15",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0336",
+   "condition": "Good",
+   "lastInspected": "2026-08-01",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0337",
+   "condition": "Fair",
+   "lastInspected": "2026-07-11",
+   "roof": "Minor leaks",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0338",
+   "condition": "Fair",
+   "lastInspected": "2026-05-16",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0339",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-08",
+   "roof": "Sound",
+   "flooring": "Cracks",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0340",
+   "condition": "Good",
+   "lastInspected": "2026-07-03",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0341",
+   "condition": "Fair",
+   "lastInspected": "2026-07-28",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0342",
+   "condition": "Fair",
+   "lastInspected": "2026-05-28",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0343",
+   "condition": "Good",
+   "lastInspected": "2026-05-17",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0344",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-06-01",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0345",
+   "condition": "Needs Repair",
+   "lastInspected": "2026-05-01",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0346",
+   "condition": "Fair",
+   "lastInspected": "2026-06-24",
+   "roof": "Sound",
+   "flooring": "Sound",
+   "fumigationDue": false,
+   "prov": "sim-ops"
+  }
+ ]
+}

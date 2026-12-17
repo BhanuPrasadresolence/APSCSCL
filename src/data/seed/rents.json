@@ -1,0 +1,2436 @@
+{
+ "_meta": {
+  "dataset": "Rent per godown",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "records": [
+  {
+   "godownId": "G0001",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.160000000000004,
+   "annualRent": 7023744,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0002",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.39,
+   "annualRent": 5065788,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0003",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.62,
+   "annualRent": 835926,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0004",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0005",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.1,
+   "annualRent": 9631440,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0006",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.85,
+   "annualRent": 7611240,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0007",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.64,
+   "annualRent": 9530976,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0008",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.07,
+   "annualRent": 4703244,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0009",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0010",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.92,
+   "annualRent": 3269448,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0011",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0012",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.62,
+   "annualRent": 2343978,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0013",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.230000000000004,
+   "annualRent": 907179,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0014",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.89,
+   "annualRent": 6533982,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0015",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.980000000000004,
+   "annualRent": 1255254,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0016",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.86,
+   "annualRent": 787878,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0017",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.04,
+   "annualRent": 1530984,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0018",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.230000000000004,
+   "annualRent": 2032758,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0019",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.46,
+   "annualRent": 831558,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0020",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.980000000000004,
+   "annualRent": 4802616,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0021",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.54,
+   "annualRent": 3116568,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0022",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.85,
+   "annualRent": 1902810,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0023",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41,
+   "annualRent": 8954400,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0024",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.78,
+   "annualRent": 1195194,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0025",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.09,
+   "annualRent": 1697514,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0026",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.55,
+   "annualRent": 2502045,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0027",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.34,
+   "annualRent": 1046682,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0028",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.63,
+   "annualRent": 1563198,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0029",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.4,
+   "annualRent": 4193280,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0030",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.04,
+   "annualRent": 7434336,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0031",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.68,
+   "annualRent": 5206656,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0032",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0033",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0034",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.96,
+   "annualRent": 2535624,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0035",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.47,
+   "annualRent": 3478293,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0036",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.57,
+   "annualRent": 1887522,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0037",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.580000000000002,
+   "annualRent": 862134,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0038",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.34,
+   "annualRent": 3221946,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0039",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.08,
+   "annualRent": 6728904,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0040",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.87,
+   "annualRent": 5118204,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0041",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.68,
+   "annualRent": 2840292,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0042",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.2,
+   "annualRent": 3516240,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0043",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.27,
+   "annualRent": 2253342,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0044",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.09,
+   "annualRent": 2546271,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0045",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.27,
+   "annualRent": 2806713,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0046",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0047",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.77,
+   "annualRent": 4124484,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0048",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0049",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0050",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.4,
+   "annualRent": 2260440,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0051",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.24,
+   "annualRent": 1207752,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0052",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0053",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.63,
+   "annualRent": 3655197,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0054",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.71,
+   "annualRent": 5685498,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0055",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0056",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.19,
+   "annualRent": 2467374,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0057",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.49,
+   "annualRent": 5076708,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0058",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.47,
+   "annualRent": 3314493,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0059",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0060",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.49,
+   "annualRent": 914277,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0061",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.12,
+   "annualRent": 2463552,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0062",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.1,
+   "annualRent": 3942120,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0063",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.57,
+   "annualRent": 4843566,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0064",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.62,
+   "annualRent": 3081078,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0065",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.7,
+   "annualRent": 2058420,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0066",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.77,
+   "annualRent": 9340968,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0067",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.85,
+   "annualRent": 869505,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0068",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.34,
+   "annualRent": 4405128,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0069",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.27,
+   "annualRent": 3851484,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0070",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0071",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38,
+   "annualRent": 3112200,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0072",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.44,
+   "annualRent": 2371824,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0073",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.31,
+   "annualRent": 2255526,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0074",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.61,
+   "annualRent": 5199012,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0075",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.68,
+   "annualRent": 3577392,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0076",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.160000000000004,
+   "annualRent": 3125304,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0077",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.92,
+   "annualRent": 7357896,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0078",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.74,
+   "annualRent": 4230408,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0079",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.51,
+   "annualRent": 6963138,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0080",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.96,
+   "annualRent": 10037664,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0081",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.19,
+   "annualRent": 1866774,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0082",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0083",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 48,
+   "annualRent": 10483200,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0084",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.52,
+   "annualRent": 1775592,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0085",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.800000000000004,
+   "annualRent": 2282280,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0086",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.65,
+   "annualRent": 5203380,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0087",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.85,
+   "annualRent": 1902810,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0088",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.62,
+   "annualRent": 2490852,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0089",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.25,
+   "annualRent": 1180725,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0090",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.9,
+   "annualRent": 1061970,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0091",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.28,
+   "annualRent": 7416864,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0092",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.03,
+   "annualRent": 2294838,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0093",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.1,
+   "annualRent": 1012830,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0094",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.6,
+   "annualRent": 4848480,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0095",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0096",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.36,
+   "annualRent": 2203656,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0097",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.63,
+   "annualRent": 5091996,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0098",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.68,
+   "annualRent": 4660656,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0099",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.04,
+   "annualRent": 4699968,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0100",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.42,
+   "annualRent": 1824732,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0101",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0102",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.21,
+   "annualRent": 10310664,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0103",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44,
+   "annualRent": 4804800,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0104",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.72,
+   "annualRent": 3007368,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0105",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0106",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.08,
+   "annualRent": 984984,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0107",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.26,
+   "annualRent": 1870596,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0108",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.24,
+   "annualRent": 4285008,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0109",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.910000000000004,
+   "annualRent": 7520058,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0110",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.730000000000004,
+   "annualRent": 4120116,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0111",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.64,
+   "annualRent": 2218944,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0112",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.7,
+   "annualRent": 7578480,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0113",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.730000000000004,
+   "annualRent": 3901716,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0114",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.550000000000004,
+   "annualRent": 2214030,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0115",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.14,
+   "annualRent": 1809444,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0116",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.53,
+   "annualRent": 2540538,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0117",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.18,
+   "annualRent": 3186456,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0118",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.28,
+   "annualRent": 3088176,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0119",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0120",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.910000000000004,
+   "annualRent": 3678129,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0121",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.67,
+   "annualRent": 5096364,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0122",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0123",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.74,
+   "annualRent": 7150416,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0124",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.84,
+   "annualRent": 7609056,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0125",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.28,
+   "annualRent": 3197376,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0126",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.75,
+   "annualRent": 2061150,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0127",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.4,
+   "annualRent": 4630080,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0128",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.660000000000004,
+   "annualRent": 7479108,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0129",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0130",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.34,
+   "annualRent": 6771492,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0140",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0150",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0148",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0149",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.83,
+   "annualRent": 3753477,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0139",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.8,
+   "annualRent": 6289920,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0143",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0141",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.69,
+   "annualRent": 4989348,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0132",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.18,
+   "annualRent": 4496856,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0142",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.300000000000004,
+   "annualRent": 2527980,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0151",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.19,
+   "annualRent": 2248974,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0144",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.26,
+   "annualRent": 1542996,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0135",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.02,
+   "annualRent": 3359538,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0146",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.480000000000004,
+   "annualRent": 886704,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0138",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.83,
+   "annualRent": 1278459,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0145",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.09,
+   "annualRent": 930657,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0136",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.69,
+   "annualRent": 2276274,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0133",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.02,
+   "annualRent": 2567292,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0147",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.51,
+   "annualRent": 2539446,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0131",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.59,
+   "annualRent": 2543814,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0134",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.400000000000002,
+   "annualRent": 5143320,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0137",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.61,
+   "annualRent": 862953,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0152",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.87,
+   "annualRent": 2122302,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0153",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.47,
+   "annualRent": 2209662,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0154",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.08,
+   "annualRent": 1969968,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0155",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.66,
+   "annualRent": 5185908,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0156",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0157",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.02,
+   "annualRent": 1256346,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0158",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.46,
+   "annualRent": 2154516,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0159",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.4,
+   "annualRent": 3974880,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0160",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0161",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.21,
+   "annualRent": 3293199,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0162",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.85,
+   "annualRent": 1142505,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0163",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.96,
+   "annualRent": 4363632,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0164",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.95,
+   "annualRent": 1008735,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0165",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0166",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.86,
+   "annualRent": 5218668,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0167",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.6,
+   "annualRent": 1272180,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0168",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.870000000000005,
+   "annualRent": 10454808,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0169",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.33,
+   "annualRent": 2975427,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0170",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0171",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0172",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45,
+   "annualRent": 9828000,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0173",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.62,
+   "annualRent": 917826,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0174",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.73,
+   "annualRent": 784329,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0175",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.910000000000004,
+   "annualRent": 8716344,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0176",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0177",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.19,
+   "annualRent": 1097187,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0178",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.37,
+   "annualRent": 1603602,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0179",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0180",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.57,
+   "annualRent": 1244061,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0181",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.86,
+   "annualRent": 1848756,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0182",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.89,
+   "annualRent": 7838376,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0183",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.87,
+   "annualRent": 2504502,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0184",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0185",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.4,
+   "annualRent": 2260440,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0186",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.45,
+   "annualRent": 3871140,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0187",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.77,
+   "annualRent": 3906084,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0188",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.16,
+   "annualRent": 6586944,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0189",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.26,
+   "annualRent": 9884784,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0190",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.6,
+   "annualRent": 4848480,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0191",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.18,
+   "annualRent": 5598684,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0192",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.81,
+   "annualRent": 2337426,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0193",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.13,
+   "annualRent": 822549,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0194",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.71,
+   "annualRent": 1111383,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0195",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.650000000000002,
+   "annualRent": 3128580,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0196",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.31,
+   "annualRent": 7493304,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0197",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.73,
+   "annualRent": 3464916,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0198",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.1,
+   "annualRent": 9631440,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0199",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.58,
+   "annualRent": 2597868,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0200",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.35,
+   "annualRent": 7938840,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0201",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0202",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.88,
+   "annualRent": 1959048,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0203",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.72,
+   "annualRent": 2605512,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0204",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.71,
+   "annualRent": 6668298,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0205",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.410000000000004,
+   "annualRent": 1103193,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0206",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.56,
+   "annualRent": 8203104,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0207",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0208",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0209",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.63,
+   "annualRent": 1672398,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0210",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.18,
+   "annualRent": 4060056,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0211",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.730000000000004,
+   "annualRent": 8458632,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0212",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.53,
+   "annualRent": 7322952,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0213",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.050000000000004,
+   "annualRent": 5137860,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0214",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.17,
+   "annualRent": 7726446,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0215",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.59,
+   "annualRent": 3340428,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0216",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.04,
+   "annualRent": 8963136,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0217",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.69,
+   "annualRent": 8449896,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0218",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.37,
+   "annualRent": 2531802,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0219",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.400000000000002,
+   "annualRent": 6639360,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0220",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0221",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.94,
+   "annualRent": 5235048,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0222",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.69,
+   "annualRent": 4770948,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0223",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0224",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.38,
+   "annualRent": 2979522,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0225",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.88,
+   "annualRent": 4464096,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0226",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.060000000000002,
+   "annualRent": 4923828,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0227",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.24,
+   "annualRent": 7574112,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0228",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.01,
+   "annualRent": 1583946,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0229",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.480000000000004,
+   "annualRent": 2101008,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0230",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.64,
+   "annualRent": 1782144,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0231",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.11,
+   "annualRent": 3178812,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0232",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.06,
+   "annualRent": 1859676,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0233",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.48,
+   "annualRent": 1609608,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0234",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.980000000000004,
+   "annualRent": 8950032,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0235",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.46,
+   "annualRent": 2740374,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0236",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.910000000000004,
+   "annualRent": 2233686,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0237",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.050000000000004,
+   "annualRent": 1284465,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0238",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.12,
+   "annualRent": 9854208,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0239",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.46,
+   "annualRent": 3763032,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0240",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.22,
+   "annualRent": 1125306,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0241",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.550000000000004,
+   "annualRent": 1941030,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0242",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.61,
+   "annualRent": 2381106,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0243",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.660000000000004,
+   "annualRent": 1892436,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0244",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.82,
+   "annualRent": 4129944,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0245",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.1,
+   "annualRent": 821730,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0246",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.87,
+   "annualRent": 6039306,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0247",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44,
+   "annualRent": 2402400,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0248",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.33,
+   "annualRent": 2311218,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0249",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.39,
+   "annualRent": 10131576,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0250",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.35,
+   "annualRent": 965055,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0251",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.75,
+   "annualRent": 10210200,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0252",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.730000000000004,
+   "annualRent": 4338516,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0253",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.64,
+   "annualRent": 1891344,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0254",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.72,
+   "annualRent": 2332512,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0255",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 38.67,
+   "annualRent": 4222764,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0256",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.39,
+   "annualRent": 3799341,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0257",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.4,
+   "annualRent": 6126120,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0258",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.480000000000004,
+   "annualRent": 9496032,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0259",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0260",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.13,
+   "annualRent": 931749,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0261",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.18,
+   "annualRent": 7564284,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0262",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.76,
+   "annualRent": 6936384,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0263",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.1,
+   "annualRent": 4602780,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0264",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.160000000000004,
+   "annualRent": 2411136,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0265",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.03,
+   "annualRent": 2567838,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0266",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.31,
+   "annualRent": 3528252,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0267",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.12,
+   "annualRent": 2408952,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0268",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.38,
+   "annualRent": 7597044,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0269",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.62,
+   "annualRent": 2343978,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0270",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0271",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.06,
+   "annualRent": 3719352,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0272",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0273",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0274",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.88,
+   "annualRent": 9583392,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0275",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0276",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.52,
+   "annualRent": 1666392,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0277",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.37,
+   "annualRent": 7506408,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0278",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.64,
+   "annualRent": 3656016,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0279",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.77,
+   "annualRent": 3141684,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0280",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 40.93,
+   "annualRent": 6704334,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0281",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.82,
+   "annualRent": 3752658,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0282",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.02,
+   "annualRent": 2458638,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0283",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.970000000000002,
+   "annualRent": 1745562,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0284",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.66,
+   "annualRent": 809718,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0285",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.24,
+   "annualRent": 2306304,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0286",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.92,
+   "annualRent": 7849296,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0287",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.730000000000004,
+   "annualRent": 4010916,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0288",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.74,
+   "annualRent": 2552004,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0289",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.27,
+   "annualRent": 1871142,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0290",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.91,
+   "annualRent": 871143,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0291",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.99,
+   "annualRent": 6058962,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0292",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.2,
+   "annualRent": 3046680,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0293",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.57,
+   "annualRent": 2051322,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0294",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.36,
+   "annualRent": 4953312,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0295",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.480000000000004,
+   "annualRent": 1828008,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0296",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.93,
+   "annualRent": 1961778,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0297",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.02,
+   "annualRent": 1802892,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0298",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0299",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0300",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0301",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.39,
+   "annualRent": 856947,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0302",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.810000000000002,
+   "annualRent": 6510504,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0303",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.95,
+   "annualRent": 4580940,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0304",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0305",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.52,
+   "annualRent": 7757568,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0306",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.550000000000004,
+   "annualRent": 7545720,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0307",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.32,
+   "annualRent": 2483208,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0308",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 33.3,
+   "annualRent": 1818180,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0309",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.900000000000002,
+   "annualRent": 5061420,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0310",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.19,
+   "annualRent": 3701061,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0311",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.67,
+   "annualRent": 7571928,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0312",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.83,
+   "annualRent": 1901718,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0313",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.39,
+   "annualRent": 938847,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0314",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.15,
+   "annualRent": 3533985,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0315",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 39.97,
+   "annualRent": 2182362,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0316",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.980000000000004,
+   "annualRent": 2292108,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0317",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.46,
+   "annualRent": 3217032,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0318",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 34.58,
+   "annualRent": 944034,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0319",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.74,
+   "annualRent": 1787604,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0320",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0321",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 41.65,
+   "annualRent": 1137045,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0322",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 46.32,
+   "annualRent": 1264536,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0323",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 31.25,
+   "annualRent": 1706250,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0324",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.46,
+   "annualRent": 1241058,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0325",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 43.82,
+   "annualRent": 2392572,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0326",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.15,
+   "annualRent": 1232595,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0327",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 45.99,
+   "annualRent": 2511054,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0328",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.87,
+   "annualRent": 2449902,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0329",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 47.14,
+   "annualRent": 3860766,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0330",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 29.21,
+   "annualRent": 6379464,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0331",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.21,
+   "annualRent": 2474199,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0332",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0333",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 37.83,
+   "annualRent": 8262072,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0334",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.04,
+   "annualRent": 1530984,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0335",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 32.19,
+   "annualRent": 5272722,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0336",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 35.72,
+   "annualRent": 1950312,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0337",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.39,
+   "annualRent": 4650282,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0338",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.45,
+   "annualRent": 2493855,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0339",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0340",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 30.13,
+   "annualRent": 2467647,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0341",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 44.36,
+   "annualRent": 3633084,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0342",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 42.25,
+   "annualRent": 2306850,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0343",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 36.63,
+   "annualRent": 1999998,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0344",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.34,
+   "annualRent": 1547364,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0345",
+   "basis": "Owned — no rent",
+   "rentPerMtMonth": 0,
+   "annualRent": 0,
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0346",
+   "basis": "Per MT of compartment capacity, per month",
+   "rentPerMtMonth": 28.95,
+   "annualRent": 3161340,
+   "prov": "sim-ops"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "_meta": {
+  "dataset": "Reporting periods",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "records": [
+  {
+   "id": "2026-27-KH",
+   "fy": "2026-27",
+   "season": "Kharif",
+   "label": "FY 2026-27 · Kharif",
+   "asOf": "2026-08-31",
+   "current": true
+  },
+  {
+   "id": "2025-26-RB",
+   "fy": "2025-26",
+   "season": "Rabi",
+   "label": "FY 2025-26 · Rabi",
+   "asOf": "2026-03-31",
+   "current": false
+  },
+  {
+   "id": "2025-26-KH",
+   "fy": "2025-26",
+   "season": "Kharif",
+   "label": "FY 2025-26 · Kharif",
+   "asOf": "2025-08-31",
+   "current": false
+  },
+  {
+   "id": "2024-25-RB",
+   "fy": "2024-25",
+   "season": "Rabi",
+   "label": "FY 2024-25 · Rabi",
+   "asOf": "2025-03-31",
+   "current": false
+  },
+  {
+   "id": "2024-25-KH",
+   "fy": "2024-25",
+   "season": "Kharif",
+   "label": "FY 2024-25 · Kharif",
+   "asOf": "2024-08-31",
+   "current": false
+  }
+ ],
+ "cycles": [
+  {
+   "id": "2026-08",
+   "label": "Aug 2026"
+  },
+  {
+   "id": "2026-07",
+   "label": "Jul 2026"
+  },
+  {
+   "id": "2026-06",
+   "label": "Jun 2026"
+  }
+ ]
+}

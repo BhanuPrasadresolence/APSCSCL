@@ -1,0 +1,2436 @@
+{
+ "_meta": {
+  "dataset": "Railway siding / rail-head distance",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "records": [
+  {
+   "godownId": "G0001",
+   "hasSiding": true,
+   "nearestRailheadKm": 45.900000000000006,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0002",
+   "hasSiding": false,
+   "nearestRailheadKm": 5.9,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0003",
+   "hasSiding": false,
+   "nearestRailheadKm": 39.6,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0004",
+   "hasSiding": false,
+   "nearestRailheadKm": 7.9,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0005",
+   "hasSiding": false,
+   "nearestRailheadKm": 47.300000000000004,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0006",
+   "hasSiding": true,
+   "nearestRailheadKm": 12.9,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0007",
+   "hasSiding": true,
+   "nearestRailheadKm": 7.5,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0008",
+   "hasSiding": true,
+   "nearestRailheadKm": 3.5,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0009",
+   "hasSiding": false,
+   "nearestRailheadKm": 20.6,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0010",
+   "hasSiding": false,
+   "nearestRailheadKm": 18.8,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0011",
+   "hasSiding": true,
+   "nearestRailheadKm": 36.5,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0012",
+   "hasSiding": true,
+   "nearestRailheadKm": 27.900000000000002,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0013",
+   "hasSiding": false,
+   "nearestRailheadKm": 14.3,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0014",
+   "hasSiding": false,
+   "nearestRailheadKm": 18.400000000000002,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0015",
+   "hasSiding": false,
+   "nearestRailheadKm": 10.100000000000001,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0016",
+   "hasSiding": false,
+   "nearestRailheadKm": 2.5,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0017",
+   "hasSiding": true,
+   "nearestRailheadKm": 43.2,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0018",
+   "hasSiding": false,
+   "nearestRailheadKm": 44.5,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0019",
+   "hasSiding": false,
+   "nearestRailheadKm": 17.400000000000002,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0020",
+   "hasSiding": false,
+   "nearestRailheadKm": 34.5,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0021",
+   "hasSiding": true,
+   "nearestRailheadKm": 35.300000000000004,
+   "railheadName": "Srikakulam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0022",
+   "hasSiding": false,
+   "nearestRailheadKm": 24.6,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0023",
+   "hasSiding": false,
+   "nearestRailheadKm": 25.6,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0024",
+   "hasSiding": false,
+   "nearestRailheadKm": 47.2,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0025",
+   "hasSiding": false,
+   "nearestRailheadKm": 12,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0026",
+   "hasSiding": false,
+   "nearestRailheadKm": 30.3,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0027",
+   "hasSiding": true,
+   "nearestRailheadKm": 34,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0028",
+   "hasSiding": false,
+   "nearestRailheadKm": 39,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0029",
+   "hasSiding": false,
+   "nearestRailheadKm": 35.5,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0030",
+   "hasSiding": false,
+   "nearestRailheadKm": 42.6,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0031",
+   "hasSiding": false,
+   "nearestRailheadKm": 4.9,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0032",
+   "hasSiding": false,
+   "nearestRailheadKm": 37.6,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0033",
+   "hasSiding": false,
+   "nearestRailheadKm": 37.9,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0034",
+   "hasSiding": true,
+   "nearestRailheadKm": 41.900000000000006,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0035",
+   "hasSiding": false,
+   "nearestRailheadKm": 15.8,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0036",
+   "hasSiding": false,
+   "nearestRailheadKm": 41.5,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0037",
+   "hasSiding": false,
+   "nearestRailheadKm": 15.200000000000001,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0038",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.700000000000003,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0039",
+   "hasSiding": false,
+   "nearestRailheadKm": 32.1,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0040",
+   "hasSiding": false,
+   "nearestRailheadKm": 13.200000000000001,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0041",
+   "hasSiding": false,
+   "nearestRailheadKm": 14.3,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0042",
+   "hasSiding": false,
+   "nearestRailheadKm": 24.6,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0043",
+   "hasSiding": false,
+   "nearestRailheadKm": 27.5,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0044",
+   "hasSiding": false,
+   "nearestRailheadKm": 47,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0045",
+   "hasSiding": false,
+   "nearestRailheadKm": 32.800000000000004,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0046",
+   "hasSiding": false,
+   "nearestRailheadKm": 27.200000000000003,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0047",
+   "hasSiding": false,
+   "nearestRailheadKm": 21.700000000000003,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0048",
+   "hasSiding": false,
+   "nearestRailheadKm": 38.900000000000006,
+   "railheadName": "Vizianagaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0049",
+   "hasSiding": false,
+   "nearestRailheadKm": 27,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0050",
+   "hasSiding": false,
+   "nearestRailheadKm": 38.5,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0051",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.700000000000001,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0052",
+   "hasSiding": false,
+   "nearestRailheadKm": 22.200000000000003,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0053",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.900000000000002,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0054",
+   "hasSiding": false,
+   "nearestRailheadKm": 41.7,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0055",
+   "hasSiding": false,
+   "nearestRailheadKm": 29.8,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0056",
+   "hasSiding": true,
+   "nearestRailheadKm": 34.1,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0057",
+   "hasSiding": false,
+   "nearestRailheadKm": 23.6,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0058",
+   "hasSiding": false,
+   "nearestRailheadKm": 18.2,
+   "railheadName": "Parvathipuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0059",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.3,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0060",
+   "hasSiding": false,
+   "nearestRailheadKm": 27.1,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0061",
+   "hasSiding": false,
+   "nearestRailheadKm": 29.1,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0062",
+   "hasSiding": false,
+   "nearestRailheadKm": 34.6,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0063",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.700000000000003,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0064",
+   "hasSiding": false,
+   "nearestRailheadKm": 17.900000000000002,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0065",
+   "hasSiding": true,
+   "nearestRailheadKm": 41.6,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0066",
+   "hasSiding": true,
+   "nearestRailheadKm": 29.1,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0067",
+   "hasSiding": false,
+   "nearestRailheadKm": 32.300000000000004,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0068",
+   "hasSiding": true,
+   "nearestRailheadKm": 32.1,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0069",
+   "hasSiding": true,
+   "nearestRailheadKm": 16.8,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0070",
+   "hasSiding": false,
+   "nearestRailheadKm": 30.400000000000002,
+   "railheadName": "Paderu goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0071",
+   "hasSiding": false,
+   "nearestRailheadKm": 32.6,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0072",
+   "hasSiding": false,
+   "nearestRailheadKm": 20.400000000000002,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0073",
+   "hasSiding": false,
+   "nearestRailheadKm": 30,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0074",
+   "hasSiding": true,
+   "nearestRailheadKm": 28,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0075",
+   "hasSiding": false,
+   "nearestRailheadKm": 41.6,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0076",
+   "hasSiding": false,
+   "nearestRailheadKm": 44.1,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0077",
+   "hasSiding": false,
+   "nearestRailheadKm": 36.7,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0078",
+   "hasSiding": false,
+   "nearestRailheadKm": 4.6000000000000005,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0079",
+   "hasSiding": false,
+   "nearestRailheadKm": 3.9000000000000004,
+   "railheadName": "Visakhapatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0080",
+   "hasSiding": true,
+   "nearestRailheadKm": 32,
+   "railheadName": "Anakapalli goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0081",
+   "hasSiding": false,
+   "nearestRailheadKm": 27.1,
+   "railheadName": "Anakapalli goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0082",
+   "hasSiding": false,
+   "nearestRailheadKm": 35.2,
+   "railheadName": "Anakapalli goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0083",
+   "hasSiding": false,
+   "nearestRailheadKm": 36,
+   "railheadName": "Anakapalli goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0084",
+   "hasSiding": false,
+   "nearestRailheadKm": 45.900000000000006,
+   "railheadName": "Anakapalli goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0085",
+   "hasSiding": false,
+   "nearestRailheadKm": 46.300000000000004,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0086",
+   "hasSiding": false,
+   "nearestRailheadKm": 19.5,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0087",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.8,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0088",
+   "hasSiding": false,
+   "nearestRailheadKm": 3.4000000000000004,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0089",
+   "hasSiding": false,
+   "nearestRailheadKm": 44.800000000000004,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0090",
+   "hasSiding": false,
+   "nearestRailheadKm": 16.5,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0091",
+   "hasSiding": false,
+   "nearestRailheadKm": 46.5,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0092",
+   "hasSiding": false,
+   "nearestRailheadKm": 24.900000000000002,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0093",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.8,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0094",
+   "hasSiding": false,
+   "nearestRailheadKm": 44.1,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0095",
+   "hasSiding": false,
+   "nearestRailheadKm": 24.8,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0096",
+   "hasSiding": false,
+   "nearestRailheadKm": 28,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0097",
+   "hasSiding": false,
+   "nearestRailheadKm": 47.400000000000006,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0098",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.9,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0099",
+   "hasSiding": false,
+   "nearestRailheadKm": 25.900000000000002,
+   "railheadName": "Kakinada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0100",
+   "hasSiding": false,
+   "nearestRailheadKm": 38,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0101",
+   "hasSiding": true,
+   "nearestRailheadKm": 14.9,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0102",
+   "hasSiding": false,
+   "nearestRailheadKm": 21,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0103",
+   "hasSiding": false,
+   "nearestRailheadKm": 12,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0104",
+   "hasSiding": false,
+   "nearestRailheadKm": 28.900000000000002,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0105",
+   "hasSiding": false,
+   "nearestRailheadKm": 14.700000000000001,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0106",
+   "hasSiding": false,
+   "nearestRailheadKm": 39.800000000000004,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0107",
+   "hasSiding": false,
+   "nearestRailheadKm": 16.8,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0108",
+   "hasSiding": false,
+   "nearestRailheadKm": 37.1,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0109",
+   "hasSiding": false,
+   "nearestRailheadKm": 43.300000000000004,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0110",
+   "hasSiding": false,
+   "nearestRailheadKm": 40,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0111",
+   "hasSiding": false,
+   "nearestRailheadKm": 41.300000000000004,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0112",
+   "hasSiding": false,
+   "nearestRailheadKm": 25.8,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0113",
+   "hasSiding": false,
+   "nearestRailheadKm": 46.900000000000006,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0114",
+   "hasSiding": false,
+   "nearestRailheadKm": 13.3,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0115",
+   "hasSiding": false,
+   "nearestRailheadKm": 33.5,
+   "railheadName": "Rajamahendravaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0116",
+   "hasSiding": false,
+   "nearestRailheadKm": 4,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0117",
+   "hasSiding": false,
+   "nearestRailheadKm": 26.400000000000002,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0118",
+   "hasSiding": false,
+   "nearestRailheadKm": 42.400000000000006,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0119",
+   "hasSiding": false,
+   "nearestRailheadKm": 6.6000000000000005,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0120",
+   "hasSiding": false,
+   "nearestRailheadKm": 7.1000000000000005,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0121",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.3,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0122",
+   "hasSiding": false,
+   "nearestRailheadKm": 37.9,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0123",
+   "hasSiding": false,
+   "nearestRailheadKm": 17.3,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0124",
+   "hasSiding": false,
+   "nearestRailheadKm": 4.1000000000000005,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0125",
+   "hasSiding": false,
+   "nearestRailheadKm": 42.7,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0126",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.1,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0127",
+   "hasSiding": false,
+   "nearestRailheadKm": 22.900000000000002,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0128",
+   "hasSiding": true,
+   "nearestRailheadKm": 2.4000000000000004,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0129",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.200000000000001,
+   "railheadName": "Amalapuram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0130",
+   "hasSiding": false,
+   "nearestRailheadKm": 31,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0140",
+   "hasSiding": false,
+   "nearestRailheadKm": 39,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0150",
+   "hasSiding": false,
+   "nearestRailheadKm": 2.6,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0148",
+   "hasSiding": false,
+   "nearestRailheadKm": 32.9,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0149",
+   "hasSiding": false,
+   "nearestRailheadKm": 22.200000000000003,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0139",
+   "hasSiding": false,
+   "nearestRailheadKm": 5.1000000000000005,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0143",
+   "hasSiding": true,
+   "nearestRailheadKm": 24,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0141",
+   "hasSiding": true,
+   "nearestRailheadKm": 34.300000000000004,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0132",
+   "hasSiding": false,
+   "nearestRailheadKm": 12.100000000000001,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0142",
+   "hasSiding": false,
+   "nearestRailheadKm": 40.1,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0151",
+   "hasSiding": false,
+   "nearestRailheadKm": 3.6,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0144",
+   "hasSiding": false,
+   "nearestRailheadKm": 36.9,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0135",
+   "hasSiding": false,
+   "nearestRailheadKm": 7.9,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0146",
+   "hasSiding": true,
+   "nearestRailheadKm": 14.8,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0138",
+   "hasSiding": false,
+   "nearestRailheadKm": 25.1,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0145",
+   "hasSiding": true,
+   "nearestRailheadKm": 21.8,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0136",
+   "hasSiding": false,
+   "nearestRailheadKm": 26.5,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0133",
+   "hasSiding": false,
+   "nearestRailheadKm": 29.8,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0147",
+   "hasSiding": false,
+   "nearestRailheadKm": 4,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0131",
+   "hasSiding": false,
+   "nearestRailheadKm": 44.2,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0134",
+   "hasSiding": false,
+   "nearestRailheadKm": 27.8,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0137",
+   "hasSiding": true,
+   "nearestRailheadKm": 38,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0152",
+   "hasSiding": false,
+   "nearestRailheadKm": 13.4,
+   "railheadName": "Eluru goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0153",
+   "hasSiding": false,
+   "nearestRailheadKm": 25.900000000000002,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0154",
+   "hasSiding": false,
+   "nearestRailheadKm": 43.5,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0155",
+   "hasSiding": false,
+   "nearestRailheadKm": 4.9,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0156",
+   "hasSiding": false,
+   "nearestRailheadKm": 32.4,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0157",
+   "hasSiding": false,
+   "nearestRailheadKm": 7,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0158",
+   "hasSiding": false,
+   "nearestRailheadKm": 3.1,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0159",
+   "hasSiding": false,
+   "nearestRailheadKm": 15,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0160",
+   "hasSiding": false,
+   "nearestRailheadKm": 3.5,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0161",
+   "hasSiding": false,
+   "nearestRailheadKm": 40.5,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0162",
+   "hasSiding": false,
+   "nearestRailheadKm": 4.4,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0163",
+   "hasSiding": false,
+   "nearestRailheadKm": 38.1,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0164",
+   "hasSiding": false,
+   "nearestRailheadKm": 45.1,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0165",
+   "hasSiding": true,
+   "nearestRailheadKm": 22.3,
+   "railheadName": "Bhimavaram goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0166",
+   "hasSiding": false,
+   "nearestRailheadKm": 45.800000000000004,
+   "railheadName": "Vijayawada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0167",
+   "hasSiding": false,
+   "nearestRailheadKm": 37.2,
+   "railheadName": "Vijayawada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0168",
+   "hasSiding": false,
+   "nearestRailheadKm": 22.700000000000003,
+   "railheadName": "Vijayawada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0169",
+   "hasSiding": false,
+   "nearestRailheadKm": 7,
+   "railheadName": "Vijayawada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0170",
+   "hasSiding": false,
+   "nearestRailheadKm": 23.1,
+   "railheadName": "Vijayawada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0171",
+   "hasSiding": false,
+   "nearestRailheadKm": 4.6000000000000005,
+   "railheadName": "Vijayawada goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0172",
+   "hasSiding": false,
+   "nearestRailheadKm": 26.700000000000003,
+   "railheadName": "Machilipatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0173",
+   "hasSiding": false,
+   "nearestRailheadKm": 26,
+   "railheadName": "Machilipatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0174",
+   "hasSiding": false,
+   "nearestRailheadKm": 43.1,
+   "railheadName": "Machilipatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0175",
+   "hasSiding": true,
+   "nearestRailheadKm": 27,
+   "railheadName": "Machilipatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0176",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.5,
+   "railheadName": "Machilipatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0177",
+   "hasSiding": false,
+   "nearestRailheadKm": 15.200000000000001,
+   "railheadName": "Machilipatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0178",
+   "hasSiding": false,
+   "nearestRailheadKm": 5.6000000000000005,
+   "railheadName": "Machilipatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0179",
+   "hasSiding": false,
+   "nearestRailheadKm": 36,
+   "railheadName": "Machilipatnam goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0180",
+   "hasSiding": false,
+   "nearestRailheadKm": 28,
+   "railheadName": "Guntur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0181",
+   "hasSiding": false,
+   "nearestRailheadKm": 12,
+   "railheadName": "Guntur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0182",
+   "hasSiding": true,
+   "nearestRailheadKm": 31.1,
+   "railheadName": "Guntur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0183",
+   "hasSiding": false,
+   "nearestRailheadKm": 18.3,
+   "railheadName": "Guntur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0184",
+   "hasSiding": false,
+   "nearestRailheadKm": 45.400000000000006,
+   "railheadName": "Guntur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0185",
+   "hasSiding": false,
+   "nearestRailheadKm": 3.4000000000000004,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0186",
+   "hasSiding": true,
+   "nearestRailheadKm": 21.5,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0187",
+   "hasSiding": false,
+   "nearestRailheadKm": 19.400000000000002,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0188",
+   "hasSiding": false,
+   "nearestRailheadKm": 42.800000000000004,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0189",
+   "hasSiding": true,
+   "nearestRailheadKm": 47.5,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0190",
+   "hasSiding": false,
+   "nearestRailheadKm": 10,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0191",
+   "hasSiding": true,
+   "nearestRailheadKm": 8,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0192",
+   "hasSiding": false,
+   "nearestRailheadKm": 28.6,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0193",
+   "hasSiding": true,
+   "nearestRailheadKm": 9.9,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0194",
+   "hasSiding": false,
+   "nearestRailheadKm": 36.7,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0195",
+   "hasSiding": false,
+   "nearestRailheadKm": 13.8,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0196",
+   "hasSiding": false,
+   "nearestRailheadKm": 13.3,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0197",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.3,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0198",
+   "hasSiding": true,
+   "nearestRailheadKm": 16.3,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0199",
+   "hasSiding": false,
+   "nearestRailheadKm": 27.1,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0200",
+   "hasSiding": false,
+   "nearestRailheadKm": 12.600000000000001,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0201",
+   "hasSiding": false,
+   "nearestRailheadKm": 11.5,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0202",
+   "hasSiding": false,
+   "nearestRailheadKm": 19.8,
+   "railheadName": "Narasaraopet goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0203",
+   "hasSiding": false,
+   "nearestRailheadKm": 12.8,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0204",
+   "hasSiding": false,
+   "nearestRailheadKm": 32.9,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0205",
+   "hasSiding": true,
+   "nearestRailheadKm": 45.300000000000004,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0206",
+   "hasSiding": false,
+   "nearestRailheadKm": 30.400000000000002,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0207",
+   "hasSiding": true,
+   "nearestRailheadKm": 42.1,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0208",
+   "hasSiding": false,
+   "nearestRailheadKm": 5.9,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0209",
+   "hasSiding": false,
+   "nearestRailheadKm": 37.2,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0210",
+   "hasSiding": false,
+   "nearestRailheadKm": 40.300000000000004,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0211",
+   "hasSiding": false,
+   "nearestRailheadKm": 46.5,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0212",
+   "hasSiding": false,
+   "nearestRailheadKm": 30.400000000000002,
+   "railheadName": "Bapatla goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0213",
+   "hasSiding": false,
+   "nearestRailheadKm": 11.200000000000001,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0214",
+   "hasSiding": false,
+   "nearestRailheadKm": 44.400000000000006,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0215",
+   "hasSiding": false,
+   "nearestRailheadKm": 39.7,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0216",
+   "hasSiding": false,
+   "nearestRailheadKm": 35.1,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0217",
+   "hasSiding": false,
+   "nearestRailheadKm": 23.6,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0218",
+   "hasSiding": false,
+   "nearestRailheadKm": 10.9,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0219",
+   "hasSiding": true,
+   "nearestRailheadKm": 15.9,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0220",
+   "hasSiding": false,
+   "nearestRailheadKm": 45.7,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0221",
+   "hasSiding": true,
+   "nearestRailheadKm": 5.9,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0222",
+   "hasSiding": false,
+   "nearestRailheadKm": 30.900000000000002,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0223",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.900000000000002,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0224",
+   "hasSiding": false,
+   "nearestRailheadKm": 24,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0225",
+   "hasSiding": false,
+   "nearestRailheadKm": 9.5,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0226",
+   "hasSiding": true,
+   "nearestRailheadKm": 24.3,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0227",
+   "hasSiding": false,
+   "nearestRailheadKm": 47.400000000000006,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0228",
+   "hasSiding": true,
+   "nearestRailheadKm": 11.200000000000001,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0229",
+   "hasSiding": false,
+   "nearestRailheadKm": 43.900000000000006,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0230",
+   "hasSiding": false,
+   "nearestRailheadKm": 44.900000000000006,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0231",
+   "hasSiding": false,
+   "nearestRailheadKm": 2.2,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0232",
+   "hasSiding": false,
+   "nearestRailheadKm": 7.1000000000000005,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0233",
+   "hasSiding": false,
+   "nearestRailheadKm": 42.2,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0234",
+   "hasSiding": false,
+   "nearestRailheadKm": 44.1,
+   "railheadName": "Ongole goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0235",
+   "hasSiding": false,
+   "nearestRailheadKm": 35.9,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0236",
+   "hasSiding": false,
+   "nearestRailheadKm": 38.5,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0237",
+   "hasSiding": false,
+   "nearestRailheadKm": 12.9,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0238",
+   "hasSiding": false,
+   "nearestRailheadKm": 18.400000000000002,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0239",
+   "hasSiding": false,
+   "nearestRailheadKm": 37.2,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0240",
+   "hasSiding": true,
+   "nearestRailheadKm": 23.400000000000002,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0241",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.3,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0242",
+   "hasSiding": false,
+   "nearestRailheadKm": 19.5,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0243",
+   "hasSiding": true,
+   "nearestRailheadKm": 2.1,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0244",
+   "hasSiding": false,
+   "nearestRailheadKm": 25.8,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0245",
+   "hasSiding": false,
+   "nearestRailheadKm": 47.5,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0246",
+   "hasSiding": false,
+   "nearestRailheadKm": 40.1,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0247",
+   "hasSiding": false,
+   "nearestRailheadKm": 40.300000000000004,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0248",
+   "hasSiding": false,
+   "nearestRailheadKm": 4.6000000000000005,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0249",
+   "hasSiding": false,
+   "nearestRailheadKm": 11.9,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0250",
+   "hasSiding": false,
+   "nearestRailheadKm": 22.200000000000003,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0251",
+   "hasSiding": false,
+   "nearestRailheadKm": 20.1,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0252",
+   "hasSiding": false,
+   "nearestRailheadKm": 6,
+   "railheadName": "Nellore goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0253",
+   "hasSiding": false,
+   "nearestRailheadKm": 35.800000000000004,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0254",
+   "hasSiding": true,
+   "nearestRailheadKm": 28.200000000000003,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0255",
+   "hasSiding": false,
+   "nearestRailheadKm": 37.9,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0256",
+   "hasSiding": false,
+   "nearestRailheadKm": 42.2,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0257",
+   "hasSiding": false,
+   "nearestRailheadKm": 32.6,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0258",
+   "hasSiding": false,
+   "nearestRailheadKm": 45.800000000000004,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0259",
+   "hasSiding": false,
+   "nearestRailheadKm": 36.300000000000004,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0260",
+   "hasSiding": false,
+   "nearestRailheadKm": 13.8,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0261",
+   "hasSiding": false,
+   "nearestRailheadKm": 15.100000000000001,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0262",
+   "hasSiding": false,
+   "nearestRailheadKm": 17.5,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0263",
+   "hasSiding": false,
+   "nearestRailheadKm": 28,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0264",
+   "hasSiding": false,
+   "nearestRailheadKm": 4.3,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0265",
+   "hasSiding": true,
+   "nearestRailheadKm": 34.1,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0266",
+   "hasSiding": false,
+   "nearestRailheadKm": 25.1,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0267",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.200000000000003,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0268",
+   "hasSiding": false,
+   "nearestRailheadKm": 33.9,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0269",
+   "hasSiding": false,
+   "nearestRailheadKm": 40.2,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0270",
+   "hasSiding": true,
+   "nearestRailheadKm": 16.5,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0271",
+   "hasSiding": false,
+   "nearestRailheadKm": 17.3,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0272",
+   "hasSiding": false,
+   "nearestRailheadKm": 22.1,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0273",
+   "hasSiding": true,
+   "nearestRailheadKm": 24.900000000000002,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0274",
+   "hasSiding": true,
+   "nearestRailheadKm": 26.8,
+   "railheadName": "Kurnool goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0275",
+   "hasSiding": false,
+   "nearestRailheadKm": 35,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0276",
+   "hasSiding": false,
+   "nearestRailheadKm": 19.8,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0277",
+   "hasSiding": false,
+   "nearestRailheadKm": 35,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0278",
+   "hasSiding": false,
+   "nearestRailheadKm": 34.2,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0279",
+   "hasSiding": false,
+   "nearestRailheadKm": 34.7,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0280",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.9,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0281",
+   "hasSiding": false,
+   "nearestRailheadKm": 30.200000000000003,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0282",
+   "hasSiding": false,
+   "nearestRailheadKm": 40.1,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0283",
+   "hasSiding": false,
+   "nearestRailheadKm": 26.5,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0284",
+   "hasSiding": false,
+   "nearestRailheadKm": 17.900000000000002,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0285",
+   "hasSiding": false,
+   "nearestRailheadKm": 29.8,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0286",
+   "hasSiding": false,
+   "nearestRailheadKm": 10.600000000000001,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0287",
+   "hasSiding": false,
+   "nearestRailheadKm": 29.6,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0288",
+   "hasSiding": false,
+   "nearestRailheadKm": 20.8,
+   "railheadName": "Nandyal goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0289",
+   "hasSiding": false,
+   "nearestRailheadKm": 15.9,
+   "railheadName": "Anantapur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0290",
+   "hasSiding": false,
+   "nearestRailheadKm": 19.8,
+   "railheadName": "Anantapur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0291",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.8,
+   "railheadName": "Anantapur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0292",
+   "hasSiding": true,
+   "nearestRailheadKm": 9.700000000000001,
+   "railheadName": "Anantapur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0293",
+   "hasSiding": false,
+   "nearestRailheadKm": 20.5,
+   "railheadName": "Anantapur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0294",
+   "hasSiding": false,
+   "nearestRailheadKm": 3.8000000000000003,
+   "railheadName": "Anantapur goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0295",
+   "hasSiding": true,
+   "nearestRailheadKm": 10,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0296",
+   "hasSiding": true,
+   "nearestRailheadKm": 9.200000000000001,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0297",
+   "hasSiding": false,
+   "nearestRailheadKm": 33.300000000000004,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0298",
+   "hasSiding": false,
+   "nearestRailheadKm": 29.3,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0299",
+   "hasSiding": false,
+   "nearestRailheadKm": 14.5,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0300",
+   "hasSiding": false,
+   "nearestRailheadKm": 27.5,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0301",
+   "hasSiding": false,
+   "nearestRailheadKm": 21.1,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0302",
+   "hasSiding": false,
+   "nearestRailheadKm": 47,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0303",
+   "hasSiding": false,
+   "nearestRailheadKm": 37,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0304",
+   "hasSiding": false,
+   "nearestRailheadKm": 6.6000000000000005,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0305",
+   "hasSiding": true,
+   "nearestRailheadKm": 3.9000000000000004,
+   "railheadName": "Puttaparthi goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0306",
+   "hasSiding": false,
+   "nearestRailheadKm": 28.200000000000003,
+   "railheadName": "Kadapa goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0307",
+   "hasSiding": true,
+   "nearestRailheadKm": 7.800000000000001,
+   "railheadName": "Kadapa goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0308",
+   "hasSiding": false,
+   "nearestRailheadKm": 15.9,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0309",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.9,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0310",
+   "hasSiding": false,
+   "nearestRailheadKm": 8.9,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0311",
+   "hasSiding": false,
+   "nearestRailheadKm": 47.800000000000004,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0312",
+   "hasSiding": false,
+   "nearestRailheadKm": 15.5,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0313",
+   "hasSiding": false,
+   "nearestRailheadKm": 7.7,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0314",
+   "hasSiding": false,
+   "nearestRailheadKm": 26,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0315",
+   "hasSiding": false,
+   "nearestRailheadKm": 23.200000000000003,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0316",
+   "hasSiding": false,
+   "nearestRailheadKm": 47.1,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0317",
+   "hasSiding": false,
+   "nearestRailheadKm": 2.4000000000000004,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0318",
+   "hasSiding": false,
+   "nearestRailheadKm": 42.5,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0319",
+   "hasSiding": false,
+   "nearestRailheadKm": 40.900000000000006,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0320",
+   "hasSiding": false,
+   "nearestRailheadKm": 33.800000000000004,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0321",
+   "hasSiding": true,
+   "nearestRailheadKm": 39.5,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0322",
+   "hasSiding": false,
+   "nearestRailheadKm": 33.7,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0323",
+   "hasSiding": true,
+   "nearestRailheadKm": 6.4,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0324",
+   "hasSiding": false,
+   "nearestRailheadKm": 24.6,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0325",
+   "hasSiding": false,
+   "nearestRailheadKm": 36.9,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0326",
+   "hasSiding": false,
+   "nearestRailheadKm": 9.700000000000001,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0327",
+   "hasSiding": false,
+   "nearestRailheadKm": 31.200000000000003,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0328",
+   "hasSiding": false,
+   "nearestRailheadKm": 45.900000000000006,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0329",
+   "hasSiding": false,
+   "nearestRailheadKm": 47,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0330",
+   "hasSiding": false,
+   "nearestRailheadKm": 14.5,
+   "railheadName": "Rayachoti goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0331",
+   "hasSiding": false,
+   "nearestRailheadKm": 45.7,
+   "railheadName": "Tirupati goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0332",
+   "hasSiding": false,
+   "nearestRailheadKm": 21,
+   "railheadName": "Tirupati goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0333",
+   "hasSiding": true,
+   "nearestRailheadKm": 42.2,
+   "railheadName": "Tirupati goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0334",
+   "hasSiding": false,
+   "nearestRailheadKm": 47.900000000000006,
+   "railheadName": "Tirupati goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0335",
+   "hasSiding": false,
+   "nearestRailheadKm": 19.1,
+   "railheadName": "Tirupati goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0336",
+   "hasSiding": true,
+   "nearestRailheadKm": 45.7,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0337",
+   "hasSiding": false,
+   "nearestRailheadKm": 39.5,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0338",
+   "hasSiding": true,
+   "nearestRailheadKm": 24.200000000000003,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0339",
+   "hasSiding": true,
+   "nearestRailheadKm": 29.200000000000003,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0340",
+   "hasSiding": false,
+   "nearestRailheadKm": 22.8,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0341",
+   "hasSiding": true,
+   "nearestRailheadKm": 31.6,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0342",
+   "hasSiding": true,
+   "nearestRailheadKm": 41.1,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0343",
+   "hasSiding": true,
+   "nearestRailheadKm": 6.7,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0344",
+   "hasSiding": false,
+   "nearestRailheadKm": 46.7,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0345",
+   "hasSiding": false,
+   "nearestRailheadKm": 22,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0346",
+   "hasSiding": false,
+   "nearestRailheadKm": 27.1,
+   "railheadName": "Chittoor goods shed",
+   "prov": "sim-ops"
+  }
+ ]
+}

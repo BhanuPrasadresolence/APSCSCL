@@ -1,0 +1,31 @@
+// Thin hooks over the domain services. Components use these, never providers.
+import { useAsync } from './useAsync';
+import { loadOverview } from '@/services/domain/overviewService';
+import { loadDistrictPositions, loadMandalPositions } from '@/services/domain/positionService';
+import { loadSeasonalModel, type Season } from '@/services/domain/seasonalService';
+import { loadRationalisation, type RetainMode } from '@/services/domain/rationalisationService';
+import { loadHireDehire } from '@/services/domain/hireService';
+import { loadTransferContext } from '@/services/domain/transferService';
+import { loadAssessmentOverview, loadGodownHistory } from '@/services/domain/assessmentService';
+import { loadIntraDistrict } from '@/services/domain/intraService';
+import { loadGodownDetails } from '@/services/domain/godownService';
+import { getProviders } from '@/services/data';
+import type { GodownFilters } from '@/types/domain';
+
+export const useOverview = (periodId: string, districtId?: string) => useAsync(() => loadOverview(periodId, districtId), [periodId, districtId]);
+export const useDistrictPositions = (periodId: string, bufferMonths?: number) => useAsync(() => loadDistrictPositions(periodId, bufferMonths), [periodId, bufferMonths]);
+export const useMandalPositions = (districtId?: string) => useAsync(() => loadMandalPositions(districtId), [districtId]);
+export const useSeasonalModel = (season: Season, districtId?: string, fillLimit?: number) => useAsync(() => loadSeasonalModel({ season, districtId, fillLimit }), [season, districtId, fillLimit]);
+export const useRationalisation = (districtId?: string, mode?: RetainMode, manualMultiplier?: number) => useAsync(() => loadRationalisation({ districtId, mode, manualMultiplier }), [districtId, mode, manualMultiplier]);
+export const useHireDehire = (districtId?: string) => useAsync(() => loadHireDehire(districtId), [districtId]);
+export const useTransferContext = (bufferMonths: number) => useAsync(() => loadTransferContext(bufferMonths), [bufferMonths]);
+export const useAssessmentOverview = (cycleId: string, districtId?: string, version = 0) => useAsync(() => loadAssessmentOverview(cycleId, districtId), [cycleId, districtId, version]);
+export const useGodownHistory = (godownId: string | undefined, cycleIds: string[], version = 0) => useAsync(() => (godownId ? loadGodownHistory(godownId, cycleIds) : Promise.resolve([])), [godownId, cycleIds.join(','), version]);
+export const useIntraDistrict = () => useAsync(() => loadIntraDistrict(), []);
+export const useGodownDetails = (filters: GodownFilters) => useAsync(() => loadGodownDetails(filters), [JSON.stringify(filters)]);
+export const useQuestionnaire = () => useAsync(() => getProviders().assessment.getQuestionnaire(), []);
+export const useCompartments = (godownId?: string) => useAsync(() => (godownId ? getProviders().storage.getCompartments({ godownId }) : Promise.resolve([])), [godownId]);
+export const useTransferRequests = (version = 0) => useAsync(() => getProviders().transfers.getTransferRequests(), [version]);
+export const useMovementPlans = (version = 0) => useAsync(() => getProviders().transfers.getMovementPlans(), [version]);
+export const useReportHistory = (version = 0) => useAsync(() => getProviders().reports.getReportHistory(), [version]);
+export const useNotifications = (version = 0) => useAsync(() => getProviders().notifications.getNotifications(), [version]);

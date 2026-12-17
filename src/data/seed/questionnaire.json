@@ -1,0 +1,558 @@
+{
+ "_meta": {
+  "dataset": "Godown assessment questionnaire",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "ref-design"
+  ]
+ },
+ "records": [
+  {
+   "id": "Q01",
+   "category": "Statutory Compliances",
+   "tag": "Grain Testing Lab",
+   "text": "Which of the following equipment have valid stamping/ verification/ calibration certificate?",
+   "options": [
+    {
+     "label": "Moisture Meter",
+     "score": 4
+    },
+    {
+     "label": "Weighing Balances/Fraction Weight",
+     "score": 4
+    },
+    {
+     "label": "Both",
+     "score": 8
+    },
+    {
+     "label": "None of the above",
+     "score": 0
+    }
+   ],
+   "maxScore": 8,
+   "threshold": true,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q02",
+   "category": "Statutory Compliances",
+   "tag": "Weighbridge",
+   "text": "Does the weighbridge have valid stamping/ verification/ calibration certificate?",
+   "options": [
+    {
+     "label": "No MTP",
+     "score": 0
+    },
+    {
+     "label": "Yes",
+     "score": 10
+    },
+    {
+     "label": "Not Applicable (only for RWC WH)",
+     "score": 10
+    }
+   ],
+   "maxScore": 10,
+   "threshold": true,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q03",
+   "category": "Statutory Compliances",
+   "tag": "Platform Scales",
+   "text": "Total no. of platform scales with valid stamping/ verification/ calibration certificate as per the capacity of the warehouse",
+   "options": [
+    {
+     "label": "0% - 20%",
+     "score": 0
+    },
+    {
+     "label": "20% - 40%",
+     "score": 1.25
+    },
+    {
+     "label": "40% - 60%",
+     "score": 2.5
+    },
+    {
+     "label": "60% - 80%",
+     "score": 3.75
+    },
+    {
+     "label": "80% - 100%",
+     "score": 5
+    }
+   ],
+   "maxScore": 5,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q04",
+   "category": "Statutory Compliances",
+   "tag": "Licences",
+   "text": "Is the warehouse registered with WDRA / holding a valid trade licence?",
+   "options": [
+    {
+     "label": "Neither",
+     "score": 0
+    },
+    {
+     "label": "One of the two",
+     "score": 4
+    },
+    {
+     "label": "Both",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": true,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q05",
+   "category": "Statutory Compliances",
+   "tag": "Fire NOC",
+   "text": "Is a valid Fire NOC available for the premises?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Applied",
+     "score": 3
+    },
+    {
+     "label": "Yes",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": true,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q06",
+   "category": "Statutory Compliances",
+   "tag": "Insurance",
+   "text": "Is the stock and structure insured for the current year?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Stock only",
+     "score": 4
+    },
+    {
+     "label": "Stock and structure",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q07",
+   "category": "Safety Standards",
+   "tag": "Fire Safety",
+   "text": "How many fire extinguishers are functional against the norm for the capacity?",
+   "options": [
+    {
+     "label": "Below 50%",
+     "score": 0
+    },
+    {
+     "label": "50% - 80%",
+     "score": 4
+    },
+    {
+     "label": "Above 80%",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": true,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q08",
+   "category": "Safety Standards",
+   "tag": "Security",
+   "text": "Which of the following equipment are available with the security personnel to immediately communicate & deal with any unlawful entry, burglary, theft etc.",
+   "options": [
+    {
+     "label": "None",
+     "score": 0
+    },
+    {
+     "label": "Mobile phone only",
+     "score": 3
+    },
+    {
+     "label": "Phone and alarm",
+     "score": 6
+    },
+    {
+     "label": "Phone, alarm and CCTV",
+     "score": 10
+    }
+   ],
+   "maxScore": 10,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q09",
+   "category": "Safety Standards",
+   "tag": "Infrastructure",
+   "text": "Which of the following are visible on the road inside the warehouse?",
+   "options": [
+    {
+     "label": "Potholes and water logging",
+     "score": 0
+    },
+    {
+     "label": "Minor potholes",
+     "score": 4
+    },
+    {
+     "label": "Neither",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q10",
+   "category": "Safety Standards",
+   "tag": "Infrastructure",
+   "text": "Which of the following is visible on the floor?",
+   "options": [
+    {
+     "label": "Cracks and dampness",
+     "score": 0
+    },
+    {
+     "label": "Minor cracks",
+     "score": 4
+    },
+    {
+     "label": "Neither",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q11",
+   "category": "Safety Standards",
+   "tag": "Infrastructure",
+   "text": "What type of lighting facility available in the shed/compartments?",
+   "options": [
+    {
+     "label": "None",
+     "score": 0
+    },
+    {
+     "label": "Tube lights",
+     "score": 4
+    },
+    {
+     "label": "Flame-proof fittings",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q12",
+   "category": "Safety Standards",
+   "tag": "CCTV",
+   "text": "Is CCTV coverage functional at gates and compartments?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Gates only",
+     "score": 4
+    },
+    {
+     "label": "Gates and compartments",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q13",
+   "category": "Safety Standards",
+   "tag": "Roof",
+   "text": "Is the roof free of leakages?",
+   "options": [
+    {
+     "label": "Leaks in many places",
+     "score": 0
+    },
+    {
+     "label": "Minor leaks",
+     "score": 4
+    },
+    {
+     "label": "No leaks",
+     "score": 10
+    }
+   ],
+   "maxScore": 10,
+   "threshold": true,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q14",
+   "category": "Operational Parameters",
+   "tag": "Operations",
+   "text": "Are the grains stored in the depot tested periodically by technical assistant?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Occasionally",
+     "score": 4
+    },
+    {
+     "label": "Yes, as scheduled",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q15",
+   "category": "Operational Parameters",
+   "tag": "Systems",
+   "text": "Is DOS/WMS functional?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Partly",
+     "score": 4
+    },
+    {
+     "label": "Yes",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q16",
+   "category": "Operational Parameters",
+   "tag": "Manpower",
+   "text": "Total no. of technical assistant/QC inspector available as per the requirement of capacity of the warehouse",
+   "options": [
+    {
+     "label": "Below 50%",
+     "score": 0
+    },
+    {
+     "label": "50% - 80%",
+     "score": 3
+    },
+    {
+     "label": "Above 80%",
+     "score": 6
+    }
+   ],
+   "maxScore": 6,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q17",
+   "category": "Operational Parameters",
+   "tag": "Equipment",
+   "text": "Is there functional conveyor belt available in the warehouse?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Yes",
+     "score": 6
+    }
+   ],
+   "maxScore": 6,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q18",
+   "category": "Operational Parameters",
+   "tag": "Operations",
+   "text": "Is quality check done before dispatching of grains?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Sometimes",
+     "score": 4
+    },
+    {
+     "label": "Always",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q19",
+   "category": "Operational Parameters",
+   "tag": "Hygiene",
+   "text": "Is prophylactic / curative treatment recorded in the register?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Partly",
+     "score": 4
+    },
+    {
+     "label": "Yes",
+     "score": 8
+    }
+   ],
+   "maxScore": 8,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q20",
+   "category": "Environmental Friendly Measures",
+   "tag": "Energy",
+   "text": "Are solar panels or other renewable sources in use?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Planned",
+     "score": 2
+    },
+    {
+     "label": "Yes",
+     "score": 6
+    }
+   ],
+   "maxScore": 6,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q21",
+   "category": "Environmental Friendly Measures",
+   "tag": "Water",
+   "text": "Is rain-water harvesting available?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Yes",
+     "score": 5
+    }
+   ],
+   "maxScore": 5,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q22",
+   "category": "Environmental Friendly Measures",
+   "tag": "Waste",
+   "text": "Is sweepage and waste disposed through an approved process?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Partly",
+     "score": 3
+    },
+    {
+     "label": "Yes",
+     "score": 6
+    }
+   ],
+   "maxScore": 6,
+   "threshold": false,
+   "prov": "ref-design"
+  },
+  {
+   "id": "Q23",
+   "category": "Environmental Friendly Measures",
+   "tag": "Green cover",
+   "text": "Is there green cover / plantation along the boundary?",
+   "options": [
+    {
+     "label": "No",
+     "score": 0
+    },
+    {
+     "label": "Some",
+     "score": 2
+    },
+    {
+     "label": "Yes",
+     "score": 4
+    }
+   ],
+   "maxScore": 4,
+   "threshold": false,
+   "prov": "ref-design"
+  }
+ ],
+ "maxScore": 172,
+ "stages": [
+  "OWNER",
+  "DM",
+  "IO1",
+  "IO2"
+ ]
+}

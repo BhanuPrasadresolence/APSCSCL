@@ -1,0 +1,59 @@
+{
+ "_meta": {
+  "dataset": "Notifications",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "records": [
+  {
+   "id": "N01",
+   "at": "2026-08-31T09:10:00",
+   "title": "Transfer request awaiting review",
+   "body": "East Godavari → Srikakulam · 3,200 MT",
+   "module": "inter-district",
+   "unread": true,
+   "prov": "sim-ops"
+  },
+  {
+   "id": "N02",
+   "at": "2026-08-31T08:40:00",
+   "title": "Threshold breach recorded",
+   "body": "A godown failed a threshold question at DM stage",
+   "module": "assessment",
+   "unread": true,
+   "prov": "sim-ops"
+  },
+  {
+   "id": "N03",
+   "at": "2026-08-30T17:05:00",
+   "title": "Lease renewal notice due",
+   "body": "Compartments with renewal in Sep 2026 need notice this week",
+   "module": "rationalisation",
+   "unread": true,
+   "prov": "sim-ops"
+  },
+  {
+   "id": "N04",
+   "at": "2026-08-30T12:30:00",
+   "title": "Seasonal peak approaching",
+   "body": "Peak month for most districts is Mar — review under-capacity districts",
+   "module": "seasonal",
+   "unread": true,
+   "prov": "sim-ops"
+  },
+  {
+   "id": "N05",
+   "at": "2026-08-29T16:00:00",
+   "title": "Report generated",
+   "body": "Statewide Position · PDF",
+   "module": "reports",
+   "unread": false,
+   "prov": "sim-ops"
+  }
+ ]
+}

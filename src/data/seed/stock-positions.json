@@ -1,0 +1,2436 @@
+{
+ "_meta": {
+  "dataset": "Stock held per godown, current cycle",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-ops"
+  ]
+ },
+ "records": [
+  {
+   "godownId": "G0001",
+   "commodity": "Rice (CMR)",
+   "heldMt": 8770,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0002",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3018,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0003",
+   "commodity": "Rice (CMR)",
+   "heldMt": 969,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0004",
+   "commodity": "Rice (CMR)",
+   "heldMt": 7358,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0005",
+   "commodity": "Rice (CMR)",
+   "heldMt": 13933,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0006",
+   "commodity": "Rice (CMR)",
+   "heldMt": 11695,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0007",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6729,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0008",
+   "commodity": "Rice (CMR)",
+   "heldMt": 7614,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0009",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3367,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0010",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5076,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0011",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3677,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0012",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2447,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0013",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1522,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0014",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10741,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0015",
+   "commodity": "Rice (CMR)",
+   "heldMt": 559,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0016",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1094,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0017",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2995,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0018",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1145,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0019",
+   "commodity": "Rice (CMR)",
+   "heldMt": 868,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0020",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2553,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0021",
+   "commodity": "Rice (CMR)",
+   "heldMt": 7594,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0022",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1799,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0023",
+   "commodity": "Rice (CMR)",
+   "heldMt": 11084,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0024",
+   "commodity": "Rice (CMR)",
+   "heldMt": 503,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0025",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2706,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0026",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3602,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0027",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1105,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0028",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1220,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0029",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1352,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0030",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6644,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0031",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3516,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0032",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1820,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0033",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1931,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0034",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1450,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0035",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3538,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0036",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2457,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0037",
+   "commodity": "Rice (CMR)",
+   "heldMt": 491,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0038",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1833,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0039",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2840,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0040",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3816,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0041",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4240,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0042",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3345,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0043",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2936,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0044",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2024,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0045",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4758,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0046",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3925,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0047",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2315,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0048",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6050,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0049",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2902,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0050",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3651,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0051",
+   "commodity": "Rice (CMR)",
+   "heldMt": 634,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0052",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4727,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0053",
+   "commodity": "Rice (CMR)",
+   "heldMt": 744,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0054",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5474,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0055",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10885,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0056",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3160,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0057",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2843,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0058",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2034,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0059",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1623,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0060",
+   "commodity": "Rice (CMR)",
+   "heldMt": 735,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0061",
+   "commodity": "Rice (CMR)",
+   "heldMt": 647,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0062",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4825,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0063",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4549,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0064",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2206,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0065",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1597,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0066",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6474,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0067",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1088,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0068",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2028,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0069",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4256,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0070",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1769,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0071",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3530,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0072",
+   "commodity": "Rice (CMR)",
+   "heldMt": 988,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0073",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2096,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0074",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5468,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0075",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4415,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0076",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2334,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0077",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2971,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0078",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4345,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0079",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6155,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0080",
+   "commodity": "Rice (CMR)",
+   "heldMt": 9998,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0081",
+   "commodity": "Rice (CMR)",
+   "heldMt": 949,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0082",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5529,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0083",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5369,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0084",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2602,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0085",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2633,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0086",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5356,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0087",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1714,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0088",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1844,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0089",
+   "commodity": "Rice (CMR)",
+   "heldMt": 446,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0090",
+   "commodity": "Rice (CMR)",
+   "heldMt": 573,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0091",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2436,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0092",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1291,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0093",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1015,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0094",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6003,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0095",
+   "commodity": "Rice (CMR)",
+   "heldMt": 400,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0096",
+   "commodity": "Rice (CMR)",
+   "heldMt": 999,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0097",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4561,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0098",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4254,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0099",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3253,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0100",
+   "commodity": "Rice (CMR)",
+   "heldMt": 947,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0101",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1792,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0102",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10759,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0103",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5153,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0104",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4248,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0105",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1679,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0106",
+   "commodity": "Rice (CMR)",
+   "heldMt": 868,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0107",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1331,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0108",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3419,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0109",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3588,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0110",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3174,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0111",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2707,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0112",
+   "commodity": "Rice (CMR)",
+   "heldMt": 12676,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0113",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5147,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0114",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1640,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0115",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2132,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0116",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2526,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0117",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3579,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0118",
+   "commodity": "Rice (CMR)",
+   "heldMt": 823,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0119",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3218,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0120",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3586,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0121",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3244,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0122",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5123,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0123",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3449,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0124",
+   "commodity": "Rice (CMR)",
+   "heldMt": 11619,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0125",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4030,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0126",
+   "commodity": "Rice (CMR)",
+   "heldMt": 845,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0127",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3878,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0128",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5972,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0129",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1067,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0130",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5239,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0140",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4135,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0150",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2911,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0148",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3540,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0149",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2423,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0139",
+   "commodity": "Rice (CMR)",
+   "heldMt": 12988,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0143",
+   "commodity": "Rice (CMR)",
+   "heldMt": 684,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0141",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5611,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0132",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5646,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0142",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1672,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0151",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1968,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0144",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2604,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0135",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5142,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0146",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1341,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0138",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1425,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0145",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1519,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0136",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3689,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0133",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3723,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0147",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3770,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0131",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3883,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0134",
+   "commodity": "Rice (CMR)",
+   "heldMt": 12422,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0137",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2070,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0152",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4141,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0153",
+   "commodity": "Rice (CMR)",
+   "heldMt": 747,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0154",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2587,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0155",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5412,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0156",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3672,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0157",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1165,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0158",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2924,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0159",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5832,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0160",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3538,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0161",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4644,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0162",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1177,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0163",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4774,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0164",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1475,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0165",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10143,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0166",
+   "commodity": "Rice (CMR)",
+   "heldMt": 8582,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0167",
+   "commodity": "Rice (CMR)",
+   "heldMt": 729,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0168",
+   "commodity": "Rice (CMR)",
+   "heldMt": 8457,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0169",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2831,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0170",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3904,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0171",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6673,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0172",
+   "commodity": "Rice (CMR)",
+   "heldMt": 11550,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0173",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1358,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0174",
+   "commodity": "Rice (CMR)",
+   "heldMt": 770,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0175",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3356,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0176",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1476,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0177",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1307,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0178",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1157,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0179",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3765,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0180",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1043,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0181",
+   "commodity": "Rice (CMR)",
+   "heldMt": 636,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0182",
+   "commodity": "Rice (CMR)",
+   "heldMt": 8761,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0183",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3105,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0184",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2530,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0185",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1784,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0186",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1953,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0187",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3134,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0188",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4073,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0189",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6519,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0190",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6814,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0191",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2767,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0192",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2027,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0193",
+   "commodity": "Rice (CMR)",
+   "heldMt": 540,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0194",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1052,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0195",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3363,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0196",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4301,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0197",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4923,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0198",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10111,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0199",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1572,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0200",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3700,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0201",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5475,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0202",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2278,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0203",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2089,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0204",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4219,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0205",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1040,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0206",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10932,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0207",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3159,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0208",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3227,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0209",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4141,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0210",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5386,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0211",
+   "commodity": "Rice (CMR)",
+   "heldMt": 7462,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0212",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5131,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0213",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2022,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0214",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3243,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0215",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2470,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0216",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2840,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0217",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10570,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0218",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1816,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0219",
+   "commodity": "Rice (CMR)",
+   "heldMt": 12098,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0220",
+   "commodity": "Rice (CMR)",
+   "heldMt": 7718,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0221",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6170,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0222",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6860,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0223",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1607,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0224",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4310,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0225",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3533,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0226",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4559,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0227",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4326,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0228",
+   "commodity": "Rice (CMR)",
+   "heldMt": 999,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0229",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1398,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0230",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1205,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0231",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1809,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0232",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1437,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0233",
+   "commodity": "Rice (CMR)",
+   "heldMt": 835,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0234",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3722,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0235",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3376,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0236",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1684,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0237",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1572,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0238",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3491,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0239",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5793,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0240",
+   "commodity": "Rice (CMR)",
+   "heldMt": 722,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0241",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3109,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0242",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2183,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0243",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2921,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0244",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2321,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0245",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1122,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0246",
+   "commodity": "Rice (CMR)",
+   "heldMt": 8630,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0247",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2077,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0248",
+   "commodity": "Rice (CMR)",
+   "heldMt": 756,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0249",
+   "commodity": "Rice (CMR)",
+   "heldMt": 12682,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0250",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1444,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0251",
+   "commodity": "Rice (CMR)",
+   "heldMt": 7175,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0252",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4107,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0253",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2343,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0254",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1386,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0255",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2309,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0256",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5364,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0257",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3076,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0258",
+   "commodity": "Rice (CMR)",
+   "heldMt": 13361,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0259",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2531,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0260",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1020,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0261",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5801,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0262",
+   "commodity": "Rice (CMR)",
+   "heldMt": 13111,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0263",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6702,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0264",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2057,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0265",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2167,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0266",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3881,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0267",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2829,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0268",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5044,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0269",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2860,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0270",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2760,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0271",
+   "commodity": "Rice (CMR)",
+   "heldMt": 7091,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0272",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3088,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0273",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3582,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0274",
+   "commodity": "Rice (CMR)",
+   "heldMt": 12590,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0275",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6656,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0276",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2559,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0277",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10698,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0278",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3239,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0279",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4126,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0280",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5254,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0281",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2027,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0282",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5121,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0283",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1605,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0284",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1592,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0285",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2212,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0286",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2715,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0287",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3265,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0288",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3511,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0289",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1876,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0290",
+   "commodity": "Rice (CMR)",
+   "heldMt": 638,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0291",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6341,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0292",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4197,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0293",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1084,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0294",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1516,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0295",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2880,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0296",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3582,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0297",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3226,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0298",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1116,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0299",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1835,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0300",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5440,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0301",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1251,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0302",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4547,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0303",
+   "commodity": "Rice (CMR)",
+   "heldMt": 3640,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0304",
+   "commodity": "Rice (CMR)",
+   "heldMt": 402,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0305",
+   "commodity": "Rice (CMR)",
+   "heldMt": 9750,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0306",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10575,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0307",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2726,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0308",
+   "commodity": "Rice (CMR)",
+   "heldMt": 711,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0309",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4871,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0310",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2038,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0311",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6074,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0312",
+   "commodity": "Rice (CMR)",
+   "heldMt": 801,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0313",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1438,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0314",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2869,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0315",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1363,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0316",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2538,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0317",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4548,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0318",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1022,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0319",
+   "commodity": "Rice (CMR)",
+   "heldMt": 842,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0320",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2285,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0321",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1391,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0322",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1264,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0323",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2032,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0324",
+   "commodity": "Rice (CMR)",
+   "heldMt": 461,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0325",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2557,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0326",
+   "commodity": "Rice (CMR)",
+   "heldMt": 380,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0327",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1452,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0328",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2712,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0329",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2780,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0330",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5841,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0331",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5979,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0332",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6761,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0333",
+   "commodity": "Rice (CMR)",
+   "heldMt": 10621,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0334",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1585,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0335",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4898,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0336",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1688,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0337",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6422,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0338",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6211,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0339",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2379,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0340",
+   "commodity": "Rice (CMR)",
+   "heldMt": 6167,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0341",
+   "commodity": "Rice (CMR)",
+   "heldMt": 2653,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0342",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1184,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0343",
+   "commodity": "Rice (CMR)",
+   "heldMt": 596,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0344",
+   "commodity": "Rice (CMR)",
+   "heldMt": 1939,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0345",
+   "commodity": "Rice (CMR)",
+   "heldMt": 4928,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  },
+  {
+   "godownId": "G0346",
+   "commodity": "Rice (CMR)",
+   "heldMt": 5799,
+   "asOf": "2026-08-31",
+   "prov": "sim-ops"
+  }
+ ]
+}

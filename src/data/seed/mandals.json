@@ -1,0 +1,980 @@
+{
+ "_meta": {
+  "dataset": "Mandal master (public geography)",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "ref-geo"
+  ]
+ },
+ "records": [
+  {
+   "id": "M0101",
+   "districtId": "D01",
+   "name": "Srikakulam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0102",
+   "districtId": "D01",
+   "name": "Amadalavalasa",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0103",
+   "districtId": "D01",
+   "name": "Narasannapeta",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0104",
+   "districtId": "D01",
+   "name": "Tekkali",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0105",
+   "districtId": "D01",
+   "name": "Palasa",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0106",
+   "districtId": "D01",
+   "name": "Ichchapuram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0107",
+   "districtId": "D01",
+   "name": "Etcherla",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0108",
+   "districtId": "D01",
+   "name": "Ponduru",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0201",
+   "districtId": "D02",
+   "name": "Vizianagaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0202",
+   "districtId": "D02",
+   "name": "Bobbili",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0203",
+   "districtId": "D02",
+   "name": "Cheepurupalli",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0204",
+   "districtId": "D02",
+   "name": "Gajapathinagaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0205",
+   "districtId": "D02",
+   "name": "Rajam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0206",
+   "districtId": "D02",
+   "name": "Nellimarla",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0207",
+   "districtId": "D02",
+   "name": "Bondapalli",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0301",
+   "districtId": "D03",
+   "name": "Parvathipuram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0302",
+   "districtId": "D03",
+   "name": "Salur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0303",
+   "districtId": "D03",
+   "name": "Palakonda",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0304",
+   "districtId": "D03",
+   "name": "Kurupam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0305",
+   "districtId": "D03",
+   "name": "Seethanagaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0306",
+   "districtId": "D03",
+   "name": "Veeraghattam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0401",
+   "districtId": "D04",
+   "name": "Paderu",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0402",
+   "districtId": "D04",
+   "name": "Araku Valley",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0403",
+   "districtId": "D04",
+   "name": "Chintapalle",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0404",
+   "districtId": "D04",
+   "name": "Rampachodavaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0405",
+   "districtId": "D04",
+   "name": "Anantagiri",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0501",
+   "districtId": "D05",
+   "name": "Visakhapatnam Rural",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0502",
+   "districtId": "D05",
+   "name": "Pendurthi",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0503",
+   "districtId": "D05",
+   "name": "Anandapuram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0504",
+   "districtId": "D05",
+   "name": "Bheemunipatnam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0505",
+   "districtId": "D05",
+   "name": "Gajuwaka",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0506",
+   "districtId": "D05",
+   "name": "Padmanabham",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0601",
+   "districtId": "D06",
+   "name": "Anakapalli",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0602",
+   "districtId": "D06",
+   "name": "Sabbavaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0603",
+   "districtId": "D06",
+   "name": "Parawada",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0604",
+   "districtId": "D06",
+   "name": "Chodavaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0605",
+   "districtId": "D06",
+   "name": "Narsipatnam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0606",
+   "districtId": "D06",
+   "name": "Yelamanchili",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0607",
+   "districtId": "D06",
+   "name": "Ravikamatham",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0701",
+   "districtId": "D07",
+   "name": "Kakinada Rural",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0702",
+   "districtId": "D07",
+   "name": "Samalkota",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0703",
+   "districtId": "D07",
+   "name": "Peddapuram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0704",
+   "districtId": "D07",
+   "name": "Pithapuram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0705",
+   "districtId": "D07",
+   "name": "Tuni",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0706",
+   "districtId": "D07",
+   "name": "Jaggampeta",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0801",
+   "districtId": "D08",
+   "name": "Rajahmundry Rural",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0802",
+   "districtId": "D08",
+   "name": "Rajanagaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0803",
+   "districtId": "D08",
+   "name": "Anaparthy",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0804",
+   "districtId": "D08",
+   "name": "Kovvur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0805",
+   "districtId": "D08",
+   "name": "Nidadavole",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0806",
+   "districtId": "D08",
+   "name": "Biccavolu",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0901",
+   "districtId": "D09",
+   "name": "Amalapuram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0902",
+   "districtId": "D09",
+   "name": "Ramachandrapuram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0903",
+   "districtId": "D09",
+   "name": "Mandapeta",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0904",
+   "districtId": "D09",
+   "name": "Razole",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0905",
+   "districtId": "D09",
+   "name": "Kothapeta",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M0906",
+   "districtId": "D09",
+   "name": "Ravulapalem",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1001",
+   "districtId": "D10",
+   "name": "Eluru",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1002",
+   "districtId": "D10",
+   "name": "Denduluru",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1003",
+   "districtId": "D10",
+   "name": "Bhimadole",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1004",
+   "districtId": "D10",
+   "name": "Jangareddigudem",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1005",
+   "districtId": "D10",
+   "name": "Nuzvid",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1006",
+   "districtId": "D10",
+   "name": "Chintalapudi",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1101",
+   "districtId": "D11",
+   "name": "Bhimavaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1102",
+   "districtId": "D11",
+   "name": "Tanuku",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1103",
+   "districtId": "D11",
+   "name": "Tadepalligudem",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1104",
+   "districtId": "D11",
+   "name": "Palakollu",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1105",
+   "districtId": "D11",
+   "name": "Narsapur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1106",
+   "districtId": "D11",
+   "name": "Attili",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1107",
+   "districtId": "D11",
+   "name": "Undi",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1201",
+   "districtId": "D12",
+   "name": "Vijayawada Rural",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1202",
+   "districtId": "D12",
+   "name": "Jaggayyapeta",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1203",
+   "districtId": "D12",
+   "name": "Nandigama",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1204",
+   "districtId": "D12",
+   "name": "Mylavaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1205",
+   "districtId": "D12",
+   "name": "Tiruvuru",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1206",
+   "districtId": "D12",
+   "name": "Ibrahimpatnam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1301",
+   "districtId": "D13",
+   "name": "Machilipatnam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1302",
+   "districtId": "D13",
+   "name": "Gudivada",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1303",
+   "districtId": "D13",
+   "name": "Pamarru",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1304",
+   "districtId": "D13",
+   "name": "Avanigadda",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1305",
+   "districtId": "D13",
+   "name": "Gannavaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1306",
+   "districtId": "D13",
+   "name": "Vuyyuru",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1401",
+   "districtId": "D14",
+   "name": "Guntur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1402",
+   "districtId": "D14",
+   "name": "Tenali",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1403",
+   "districtId": "D14",
+   "name": "Mangalagiri",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1404",
+   "districtId": "D14",
+   "name": "Ponnur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1405",
+   "districtId": "D14",
+   "name": "Prathipadu",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1406",
+   "districtId": "D14",
+   "name": "Tadikonda",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1501",
+   "districtId": "D15",
+   "name": "Narasaraopet",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1502",
+   "districtId": "D15",
+   "name": "Sattenapalle",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1503",
+   "districtId": "D15",
+   "name": "Piduguralla",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1504",
+   "districtId": "D15",
+   "name": "Vinukonda",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1505",
+   "districtId": "D15",
+   "name": "Gurazala",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1506",
+   "districtId": "D15",
+   "name": "Macherla",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1601",
+   "districtId": "D16",
+   "name": "Bapatla",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1602",
+   "districtId": "D16",
+   "name": "Chirala",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1603",
+   "districtId": "D16",
+   "name": "Repalle",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1604",
+   "districtId": "D16",
+   "name": "Addanki",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1605",
+   "districtId": "D16",
+   "name": "Parchur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1606",
+   "districtId": "D16",
+   "name": "Vemuru",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1701",
+   "districtId": "D17",
+   "name": "Ongole",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1702",
+   "districtId": "D17",
+   "name": "Kondapi",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1703",
+   "districtId": "D17",
+   "name": "Markapur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1704",
+   "districtId": "D17",
+   "name": "Giddalur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1705",
+   "districtId": "D17",
+   "name": "Darsi",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1706",
+   "districtId": "D17",
+   "name": "Kanigiri",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1801",
+   "districtId": "D18",
+   "name": "Nellore Rural",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1802",
+   "districtId": "D18",
+   "name": "Kavali",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1803",
+   "districtId": "D18",
+   "name": "Atmakur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1804",
+   "districtId": "D18",
+   "name": "Kovur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1805",
+   "districtId": "D18",
+   "name": "Buchireddipalem",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1806",
+   "districtId": "D18",
+   "name": "Udayagiri",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1901",
+   "districtId": "D19",
+   "name": "Kurnool",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1902",
+   "districtId": "D19",
+   "name": "Adoni",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1903",
+   "districtId": "D19",
+   "name": "Yemmiganur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1904",
+   "districtId": "D19",
+   "name": "Pattikonda",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1905",
+   "districtId": "D19",
+   "name": "Kodumur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M1906",
+   "districtId": "D19",
+   "name": "Alur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2001",
+   "districtId": "D20",
+   "name": "Nandyal",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2002",
+   "districtId": "D20",
+   "name": "Allagadda",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2003",
+   "districtId": "D20",
+   "name": "Banaganapalle",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2004",
+   "districtId": "D20",
+   "name": "Nandikotkur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2005",
+   "districtId": "D20",
+   "name": "Dhone",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2006",
+   "districtId": "D20",
+   "name": "Bethamcherla",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2101",
+   "districtId": "D21",
+   "name": "Anantapur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2102",
+   "districtId": "D21",
+   "name": "Guntakal",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2103",
+   "districtId": "D21",
+   "name": "Tadipatri",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2104",
+   "districtId": "D21",
+   "name": "Gooty",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2105",
+   "districtId": "D21",
+   "name": "Rayadurg",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2106",
+   "districtId": "D21",
+   "name": "Kalyandurg",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2201",
+   "districtId": "D22",
+   "name": "Puttaparthi",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2202",
+   "districtId": "D22",
+   "name": "Hindupur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2203",
+   "districtId": "D22",
+   "name": "Dharmavaram",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2204",
+   "districtId": "D22",
+   "name": "Kadiri",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2205",
+   "districtId": "D22",
+   "name": "Penukonda",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2206",
+   "districtId": "D22",
+   "name": "Madakasira",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2301",
+   "districtId": "D23",
+   "name": "Kadapa",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2302",
+   "districtId": "D23",
+   "name": "Proddatur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2303",
+   "districtId": "D23",
+   "name": "Pulivendula",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2304",
+   "districtId": "D23",
+   "name": "Jammalamadugu",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2305",
+   "districtId": "D23",
+   "name": "Mydukur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2306",
+   "districtId": "D23",
+   "name": "Badvel",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2401",
+   "districtId": "D24",
+   "name": "Rayachoti",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2402",
+   "districtId": "D24",
+   "name": "Madanapalle",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2403",
+   "districtId": "D24",
+   "name": "Rajampet",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2404",
+   "districtId": "D24",
+   "name": "Pileru",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2405",
+   "districtId": "D24",
+   "name": "Railway Kodur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2406",
+   "districtId": "D24",
+   "name": "Thamballapalle",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2501",
+   "districtId": "D25",
+   "name": "Tirupati Rural",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2502",
+   "districtId": "D25",
+   "name": "Renigunta",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2503",
+   "districtId": "D25",
+   "name": "Srikalahasti",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2504",
+   "districtId": "D25",
+   "name": "Gudur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2505",
+   "districtId": "D25",
+   "name": "Naidupeta",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2506",
+   "districtId": "D25",
+   "name": "Sullurpeta",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2507",
+   "districtId": "D25",
+   "name": "Puttur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2601",
+   "districtId": "D26",
+   "name": "Chittoor",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2602",
+   "districtId": "D26",
+   "name": "Palamaner",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2603",
+   "districtId": "D26",
+   "name": "Kuppam",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2604",
+   "districtId": "D26",
+   "name": "Punganur",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2605",
+   "districtId": "D26",
+   "name": "Nagari",
+   "prov": "ref-geo"
+  },
+  {
+   "id": "M2606",
+   "districtId": "D26",
+   "name": "Bangarupalem",
+   "prov": "ref-geo"
+  }
+ ]
+}

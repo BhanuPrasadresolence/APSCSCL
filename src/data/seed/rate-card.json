@@ -1,0 +1,26 @@
+{
+ "_meta": {
+  "dataset": "Planning constants and freight rate card",
+  "demo": true,
+  "banner": "DEMO / SIMULATED DATA",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "generator": "scripts/generate-seed.mjs",
+  "provenance": [
+   "sim-rates"
+  ]
+ },
+ "record": {
+  "workingFillLimit": 0.85,
+  "compartmentSizeMt": 2275,
+  "hiredCeilingMt": 1250000,
+  "utilisationNormPct": 80,
+  "roadFreightBasePerMt": 55,
+  "roadFreightPerMtKm": 2.6,
+  "railFreightBasePerMt": 180,
+  "railFreightPerMtKm": 0.95,
+  "rakeMinimumMt": 910,
+  "roadLegToRailheadPerMtKm": 11.9,
+  "roadDistanceFactor": 1.25,
+  "prov": "sim-rates"
+ }
+}
