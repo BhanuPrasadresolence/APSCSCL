@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useNotifications } from '@/hooks/useDomain';
 import { getProviders } from '@/services/data';
+import { env } from '@/config/env';
 import { fmtDate } from '@/utils/format';
 import { GlobalSearch } from './GlobalSearch';
 
@@ -27,6 +28,7 @@ export function Topbar({ aiOpen, helpOpen, onAi, onHelp, onMenu }: { aiOpen: boo
       </div>
       <GlobalSearch />
       <div className="topbar-right" onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node)) setMenu(''); }}>
+        {env.dataSource === 'seed' && <span className="mock-badge" title="Simulated demo data, not APSCSCL measurements">Mock data</span>}
         <button type="button" className="top-action ai" aria-expanded={aiOpen} onClick={onAi}>✦ <span>AI</span></button>
         <div className="rel">
           <button type="button" className="top-action" aria-expanded={menu === 'actions'} onClick={() => toggle('actions')}>⚡ <span>Actions</span></button>

@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { env } from '@/config/env';
-import { useReference } from '@/context/ReferenceContext';
 import { AssistantChat, type ChatMessage } from '../common/Assistant';
 import { Sidebar } from './Sidebar';
 import { Topbar } from './Topbar';
@@ -13,7 +12,6 @@ export function AppShell() {
   const [drawer, setDrawer] = useState<'' | 'ai' | 'help'>('');
   const [chat, setChat] = useState<ChatMessage[]>([]);
   const location = useLocation();
-  const ref = useReference();
 
   useEffect(() => {
     const id = location.hash.slice(1);
@@ -35,12 +33,7 @@ export function AppShell() {
       <Sidebar collapsed={collapsed} mobileOpen={mobileOpen} onToggle={toggleSidebar} onNavigate={() => setMobileOpen(false)} />
       <section className="workspace">
         <Topbar aiOpen={drawer === 'ai'} helpOpen={drawer === 'help'} onAi={() => setDrawer((d) => (d === 'ai' ? '' : 'ai'))} onHelp={() => setDrawer((d) => (d === 'help' ? '' : 'help'))} onMenu={() => setMobileOpen((o) => !o)} />
-        {env.dataSource === 'seed' ? (
-          <div className="demo-strip" role="note">
-            <b>DEMO / SIMULATED DATA</b>
-            <span>All operating figures are generated seed values, not APSCSCL measurements. District and mandal names are public geography. Cycle {ref.cycles[0]?.label}.</span>
-          </div>
-        ) : (
+        {env.dataSource !== 'seed' && (
           <div className="demo-strip" role="note"><b>API DATA SOURCE</b><span>Figures come from the configured API. Missing endpoints show errors; seed data is never substituted.</span></div>
         )}
         <div className="content-shell">
